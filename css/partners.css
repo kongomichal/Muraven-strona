@@ -63,6 +63,10 @@
   max-height: 30px;
 }
 
+.partner-logo-item img[alt="Safe Property"] {
+  max-height: 30px;
+}
+
 .partner-logo-item img[alt="BookingHost"] {
   max-height: 22px;
 }
