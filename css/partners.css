@@ -21,11 +21,13 @@
 }
 
 .logos-track {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
   align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
+  justify-items: center;
   gap: 20px 38px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
 .partner-logo-item {
