@@ -34,6 +34,9 @@
   .footer-inner .brand-col {
     grid-column: 1 / -1;
   }
+  .partner-logo-item {
+    flex: 0 0 calc((100% - 4 * 32px) / 5);
+  }
 }
 
 /* Smartphones & Portrait Tablets */
@@ -204,11 +207,11 @@
   }
 
   .logos-track {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px 24px;
+    gap: 16px 20px;
   }
 
   .partner-logo-item {
+    flex: 0 0 calc((100% - 2 * 20px) / 3);
     height: 38px;
     padding: 2px 4px;
   }
@@ -219,6 +222,10 @@
   }
 
   .partner-logo-item img[alt="CityFit"] {
+    max-height: 28px;
+  }
+
+  .partner-logo-item img[alt="Dr.Max"] {
     max-height: 28px;
   }
 

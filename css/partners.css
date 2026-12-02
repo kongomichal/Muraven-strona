@@ -21,16 +21,17 @@
 }
 
 .logos-track {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-items: center;
-  gap: 20px 38px;
-  max-width: 1000px;
+  justify-content: center;
+  gap: 20px 32px;
+  max-width: 1120px;
   margin: 0 auto;
 }
 
 .partner-logo-item {
+  flex: 0 0 calc((100% - 6 * 32px) / 7);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -67,6 +68,10 @@
 
 .partner-logo-item img[alt="Safe Property"] {
   max-height: 30px;
+}
+
+.partner-logo-item img[alt="Dr.Max"] {
+  max-height: 34px;
 }
 
 .partner-logo-item img[alt="BookingHost"] {
