@@ -129,6 +129,10 @@
   gap: 28px;
 }
 
+.nav-mobile-contact {
+  display: none;
+}
+
 .nav-item {
   font-size: 0.92rem;
   font-weight: 600;
