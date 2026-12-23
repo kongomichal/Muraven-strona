@@ -5,6 +5,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google tag (gtag.js) + Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function() {
+      var granted = false;
+      try {
+        var saved = JSON.parse(localStorage.getItem('muraven_cookie_consent') || 'null');
+        granted = Boolean(saved && saved.status === 'all');
+      } catch (e) {}
+      gtag('consent', 'default', {
+        'analytics_storage': granted ? 'granted' : 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'url_passthrough': true
+      });
+    })();
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EJT8FWMJF"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-5EJT8FWMJF');
+  </script>
+
   <title>Muraven | Generalne Wykonawstwo, Elewacje Klinkierowe, Brukarstwo i Remonty</title>
   <meta name="description" content="Kompleksowe usługi budowlane i wykończeniowe dla klientów biznesowych i indywidualnych. Elewacje klinkierowe, brukarstwo, remonty wnętrz i obsługa sieci handlowych.">
   
@@ -1276,7 +1302,7 @@
   <script src="js/portfolio.js?v=9a3e16ed"></script>
   <script src="js/modal.js?v=75c631ee"></script>
   <script src="js/counters.js?v=c3dfa6ed"></script>
-  <script src="js/contact-form.js?v=e570aca3"></script>
-  <script src="js/cookie-banner.js?v=dee4a135"></script>
+  <script src="js/contact-form.js?v=c4083518"></script>
+  <script src="js/cookie-banner.js?v=96ba2d4e"></script>
 </body>
 </html>

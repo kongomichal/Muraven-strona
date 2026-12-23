@@ -3,6 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google tag (gtag.js) + Google Consent Mode v2 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function() {
+      var granted = false;
+      try {
+        var saved = JSON.parse(localStorage.getItem('muraven_cookie_consent') || 'null');
+        granted = Boolean(saved && saved.status === 'all');
+      } catch (e) {}
+      gtag('consent', 'default', {
+        'analytics_storage': granted ? 'granted' : 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'url_passthrough': true
+      });
+    })();
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5EJT8FWMJF"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-5EJT8FWMJF');
+  </script>
+
   <title>Muraven | Generalne Wykonawstwo, Elewacje Klinkierowe, Brukarstwo i Remonty</title>
   <meta name="description" content="Kompleksowe usługi budowlane i wykończeniowe dla klientów biznesowych i indywidualnych. Elewacje klinkierowe, brukarstwo, remonty wnętrz i obsługa sieci handlowych.">
   

@@ -192,6 +192,12 @@ document.addEventListener('DOMContentLoaded', () => {
         const data = await response.json();
 
         if (response.ok && data.success !== 'false') {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'generate_lead', {
+              service_type: service,
+              preferred_term: preferredTerm
+            });
+          }
           if (formFeedback) {
             formFeedback.className = 'form-feedback success';
             formFeedback.style.display = 'block';
@@ -230,5 +236,18 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
+
+  // Zliczanie kliknięć w telefon i e-mail w Google Analytics 4
+  document.addEventListener('click', (e) => {
+    if (typeof window.gtag !== 'function') return;
+    const link = e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (!link) return;
+    const href = link.getAttribute('href') || '';
+    if (href.startsWith('tel:')) {
+      window.gtag('event', 'click_phone', { link_url: href });
+    } else if (href.startsWith('mailto:')) {
+      window.gtag('event', 'click_email', { link_url: href });
+    }
+  });
 
 });

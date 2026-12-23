@@ -35,6 +35,11 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) {
       // Obsługa specyficznych trybów przeglądarek blokujących localStorage
     }
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', {
+        'analytics_storage': type === 'all' ? 'granted' : 'denied'
+      });
+    }
     hideBanner();
   }
 
