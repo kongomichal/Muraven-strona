@@ -1,0 +1,1854 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEMO PROPOZYCJA | Muraven — Elewacje klinkierowe, Prace budowlane B2B i Serwis obiektów</title>
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- Bazowy arkusz strony Muraven -->
+  <link rel="stylesheet" href="css/app.css?v=32dad966">
+
+  <!-- Nadpisania i nowe elementy dla wersji DEMO -->
+  <style>
+    /* Górny pasek informacyjny wersji DEMO */
+    .demo-banner {
+      background: linear-gradient(90deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      color: #f8fafc;
+      font-size: 0.82rem;
+      padding: 8px 16px;
+      border-bottom: 2px solid var(--color-cyan);
+      position: relative;
+      z-index: 1100;
+    }
+    .demo-banner-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .demo-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(36, 185, 192, 0.16);
+      color: #5eead4;
+      border: 1px solid rgba(36, 185, 192, 0.4);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .demo-back-link {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.78rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .demo-back-link:hover {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+
+    /* Poprawka kontrastu ikony tarczy w Hero */
+    .trust-header-title i {
+      color: var(--color-cyan) !important;
+    }
+
+    /* Hero B2B badge & CTA */
+    .hero-b2b-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(36, 185, 192, 0.12);
+      border: 1px solid rgba(36, 185, 192, 0.35);
+      color: #5eead4;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+      width: fit-content;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 4px;
+    }
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.84rem;
+      color: #cbd5e1;
+    }
+    .hero-meta-strip span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .hero-meta-strip i {
+      color: var(--color-cyan);
+    }
+
+    /* Poprawiony układ 7 u góry + 6 wyśrodkowanych na dole dla 13 logotypów */
+    .logos-track {
+      max-width: 1180px;
+      gap: 20px 24px;
+    }
+    .partner-logo-item {
+      flex: 0 0 calc((100% - 6 * 24px) / 7);
+    }
+    .partner-logo-item img[alt="CityFit"] {
+      max-height: 38px;
+    }
+
+    /* Czystsze odstępy w kartach usług (usunięcie pustych dziur) */
+    .service-list {
+      gap: 10px;
+    }
+    .service-list li {
+      min-height: auto;
+      line-height: 1.45;
+    }
+    .service-desc {
+      min-height: 4.8rem;
+    }
+    .service-stat-suffix.unit-word {
+      font-size: 1.12rem;
+      margin-left: 2px;
+    }
+
+    /* Dyskretny komunikat o profilu B2B vs wybrane zlecenia prywatne */
+    .b2b-scope-note {
+      margin-top: 32px;
+      background: #f8fafc;
+      border: 1px solid var(--color-card-border);
+      border-left: 4px solid var(--color-primary);
+      border-radius: var(--radius-md);
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.9rem;
+      color: var(--color-text-muted);
+    }
+    .b2b-scope-note i {
+      color: var(--color-cyan);
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+    .b2b-scope-note strong {
+      color: var(--color-primary);
+    }
+
+    /* Wyróżnione realizacje B2B widoczne od razu (bez rozwijania) */
+    .featured-portfolio-wrap {
+      margin-bottom: 42px;
+    }
+    .featured-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .featured-label {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .featured-label i {
+      color: var(--color-accent);
+    }
+    .featured-hint {
+      font-size: 0.84rem;
+      color: var(--color-text-muted);
+    }
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .ba-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(18, 35, 48, 0.88);
+      color: #5eead4;
+      border: 1px solid rgba(94, 234, 212, 0.4);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+    .cat-count-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--color-secondary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    /* Boks podsumowania serwisu technicznego w kategorii 4 */
+    .service-summary-box {
+      margin-top: 22px;
+      background: #f8fafc;
+      border: 1px solid var(--color-card-border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .service-summary-box i {
+      color: var(--color-accent);
+      font-size: 1.25rem;
+      margin-top: 2px;
+    }
+    .service-summary-box h4 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .service-summary-box p {
+      font-size: 0.88rem;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    /* Karta danych rejestrowych B2B w lewej kolumnie kontaktu */
+    .company-registry-card {
+      margin-top: 22px;
+      background: #f8fafc;
+      border: 1px solid var(--color-card-border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+    .company-registry-card h4 {
+      font-size: 0.96rem;
+      color: var(--color-primary);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .company-registry-card h4 i {
+      color: var(--color-cyan);
+    }
+    .registry-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 16px;
+      font-size: 0.84rem;
+    }
+    .registry-item span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text-light);
+      font-weight: 700;
+    }
+    .registry-item strong {
+      color: var(--color-primary);
+      font-weight: 600;
+    }
+    .placeholder-tag {
+      display: inline-block;
+      background: rgba(212, 35, 116, 0.1);
+      color: var(--color-accent);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.78rem;
+    }
+    .form-files-hint {
+      margin-top: -8px;
+      margin-bottom: 18px;
+      font-size: 0.82rem;
+      color: var(--color-text-muted);
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: var(--radius-sm);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .form-files-hint i {
+      color: var(--color-cyan);
+    }
+    .form-files-hint a {
+      color: var(--color-accent);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* Stopka z linkiem do Polityki Prywatności */
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .footer-legal-links a {
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 0.76rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .footer-legal-links a:hover {
+      color: #ffffff;
+    }
+
+    @media (max-width: 1024px) {
+      .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .partner-logo-item {
+        flex: 0 0 calc((100% - 4 * 24px) / 5);
+      }
+    }
+    @media (max-width: 768px) {
+      .featured-grid {
+        grid-template-columns: 1fr;
+      }
+      .registry-grid {
+        grid-template-columns: 1fr;
+      }
+      .partner-logo-item {
+        flex: 0 0 calc((100% - 2 * 20px) / 3);
+      }
+      .b2b-scope-note {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= DEMO PREVIEW BANNER ================= -->
+  <div class="demo-banner">
+    <div class="demo-banner-inner">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <span class="demo-pill"><i class="fa-solid fa-flask"></i> Wersja DEMO (propozycja)</span>
+        <span>Wizytówka B2B po zmianach z audytu — obecna strona główna pozostaje bez zmian.</span>
+      </div>
+      <a href="index.html" class="demo-back-link">
+        <i class="fa-solid fa-arrow-left"></i> Wróć do obecnej wersji
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= STICKY SITE HEADER ================= -->
+  <header class="site-header" id="site-header">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-contact">
+          <a href="tel:+48572533862" class="topbar-contact-item">
+            <i class="fa-solid fa-phone"></i> +48 572 533 862
+          </a>
+          <a href="mailto:kontakt@muraven.pl" class="topbar-contact-item">
+            <i class="fa-solid fa-envelope"></i> kontakt@muraven.pl
+          </a>
+          <span class="topbar-contact-item">
+            <i class="fa-solid fa-location-dot"></i> Obszar działania: Wielkopolska
+          </span>
+        </div>
+        <div class="topbar-badge">
+          <i class="fa-solid fa-shield-halved"></i> Gwarancja jakości i terminowości
+        </div>
+      </div>
+    </div>
+
+    <div class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a href="#home" class="brand-logo" id="brand-logo" aria-label="Muraven">
+          <img src="images/logo-muraven.png" alt="Muraven" class="site-logo-img">
+        </a>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="#home" class="nav-item active">Strona główna</a>
+          <a href="#services" class="nav-item">Usługi</a>
+          <a href="#portfolio" class="nav-item">Realizacje</a>
+          <a href="#process" class="nav-item">Współpraca</a>
+          <a href="#contact" class="nav-item nav-btn-primary">Kontakt</a>
+          <div class="nav-mobile-contact">
+            <a href="tel:+48572533862" class="nav-mobile-contact-item">
+              <i class="fa-solid fa-phone"></i> +48 572 533 862
+            </a>
+            <a href="mailto:kontakt@muraven.pl" class="nav-mobile-contact-item">
+              <i class="fa-solid fa-envelope"></i> kontakt@muraven.pl
+            </a>
+            <div class="nav-mobile-contact-item">
+              <i class="fa-solid fa-location-dot"></i> Obszar działania: Wielkopolska
+            </div>
+          </div>
+        </nav>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu mobilne">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="nav-backdrop" id="nav-backdrop"></div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION (100% B2B WIZYTÓWKA) ================= -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-b2b-kicker">
+          <i class="fa-solid fa-building"></i> Partner wykonawczy B2B • Wielkopolska
+        </div>
+        <h1 class="hero-title">
+          Sprawdzony podwykonawca<br>
+          <span class="gradient-text">dla deweloperów i biznesu.</span>
+        </h1>
+        <p class="hero-description">
+          Specjalizujemy się w montażu <strong>płytek elewacyjnych</strong>, podbudowach dla sieci handlowych, rebrandingach lokali oraz <strong>serwisie technicznym obiektów komercyjnych</strong>. Terminowo, na jasnych zasadach i bez pośredników.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">
+            <span>Zapytanie ofertowe / Kontakt</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#portfolio" class="btn btn-secondary">
+            <span>Zobacz realizacje</span>
+            <i class="fa-solid fa-images"></i>
+          </a>
+        </div>
+
+        <div class="hero-meta-strip">
+          <span><i class="fa-solid fa-check"></i> Faktura VAT &amp; polisa OC</span>
+          <span><i class="fa-solid fa-check"></i> Prace nocne i weekendowe</span>
+          <span><i class="fa-solid fa-check"></i> Odbiory protokołem</span>
+        </div>
+      </div>
+
+      <div class="hero-card-wrapper">
+        <div class="hero-card hero-trust-card">
+          <div class="hero-card-header">
+            <div class="trust-header-bar">
+              <h3 class="trust-header-title">
+                <i class="fa-solid fa-shield-halved"></i>
+                Standard Wykonawczy
+              </h3>
+            </div>
+            <p class="trust-header-desc">
+              Konkretne warunki, brak pośredników i pełna decyzyjność na miejscu robót.
+            </p>
+          </div>
+
+          <div class="trust-card-list">
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fa-solid fa-user-check"></i></div>
+              <div class="trust-text">
+                <strong>Bezpośredni kontakt z wykonawcą</strong>
+                <span>Rozmawiasz bezpośrednio z osobą kierującą pracami, bez zbędnych pośredników.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="trust-text">
+                <strong>Prace nocne i weekendowe</strong>
+                <span>Elastyczny harmonogram bez przestojów i paraliżu na czynnych obiektach handlowych.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fa-solid fa-file-shield"></i></div>
+              <div class="trust-text">
+                <strong>Polisa OC i faktura VAT</strong>
+                <span>Ubezpieczenie OC wykonawcy, rzetelne umowy i pełne rozliczenia formalne.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="trust-text">
+                <strong>Szybka reakcja w Wielkopolsce</strong>
+                <span>Sprawny dojazd na pilne zgłoszenia serwisowe i terminowa realizacja etapów.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRUST LOGO CLOUD (7 + 6) ================= -->
+  <section class="partners-section">
+    <div class="container">
+      <div class="partners-title-wrapper">
+        <p class="partners-subtitle">ZAUFALI NAM LIDERZY BRANŻY I NAJWIĘKSZE SIECI W POLSCE</p>
+      </div>
+      <div class="logos-track">
+        <div class="partner-logo-item" title="Dino Polska">
+          <img src="images/logos/dino.png" alt="Dino Polska" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Biedronka">
+          <img src="images/logos/biedronka.png" alt="Biedronka" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="BNP Paribas">
+          <img src="images/logos/bnp-paribas.png" alt="BNP Paribas" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Gaz-System S.A.">
+          <img src="images/logos/gaz-system.png" alt="Gaz-System S.A." loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Deichmann">
+          <img src="images/logos/deichmann.png" alt="Deichmann" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Erste Bank">
+          <img src="images/logos/erste-bank.png" alt="Erste Bank" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="BookingHost">
+          <img src="images/logos/bookinghost.png" alt="BookingHost" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Tefra Koncept">
+          <img src="images/logos/tefra-koncept.png" alt="Tefra Koncept" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="SMYK">
+          <img src="images/logos/smyk.png" alt="SMYK" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="MAX Polska">
+          <img src="images/logos/max.png" alt="MAX Polska" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="CityFit">
+          <img src="images/logos/cityfit.png" alt="CityFit" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Safe Property">
+          <img src="images/logos/safe-property.png" alt="Safe Property" loading="lazy">
+        </div>
+        <div class="partner-logo-item" title="Dr.Max">
+          <img src="images/logos/dr-max.png" alt="Dr.Max" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES SECTION (4 FILARY B2B 1:1 Z PORTFOLIO) ================= -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-tag">ZAKRES DZIAŁANIA B2B</div>
+        <h2 class="section-heading">Zakres usług potwierdzony liczbami</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          </div>
+          <div class="service-metric">
+            <span class="service-stat-num stat-number" data-target="2000">2000</span>
+            <span class="service-stat-suffix">+ m²</span>
+          </div>
+          <h3 class="service-title">Płytki elewacyjne i klinkier</h3>
+          <p class="service-desc">
+            Montaż płytek elewacyjnych oraz murowanie klinkieru i ogrodzeń na inwestycjach deweloperskich i komercyjnych.
+          </p>
+          <ul class="service-list">
+            <li>Montaż płytek na elewacjach budynków</li>
+            <li>Murowanie cegły klinkierowej i ogrodzeń</li>
+            <li>Precyzyjne fugowanie i spoinowanie</li>
+            <li>Hydrofobizacja i renowacja fasad</li>
+          </ul>
+          <a href="#portfolio" class="service-link" data-filter="klinkier">
+            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon"><i class="fa-solid fa-recycle"></i></div>
+          </div>
+          <div class="service-metric">
+            <span class="service-stat-num stat-number" data-target="30">30</span>
+            <span class="service-stat-suffix">+</span>
+          </div>
+          <h3 class="service-title">Podbudowy pod recyklomaty</h3>
+          <p class="service-desc">
+            Prace ziemne, korytowanie i utwardzanie nawierzchni pod automaty recyklingowe i ciągi techniczne dla sieci.
+          </p>
+          <ul class="service-list">
+            <li>Ponad 30 punktów Dino i Biedronka</li>
+            <li>Podbudowy z kruszywa pod obciążenia</li>
+            <li>Montaż obrzeży i krawężników drogowych</li>
+            <li>Utwardzenia nawierzchni i chodniki B2B</li>
+          </ul>
+          <a href="#portfolio" class="service-link" data-filter="brukarstwo">
+            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon"><i class="fa-solid fa-building-columns"></i></div>
+          </div>
+          <div class="service-metric">
+            <span class="service-stat-num stat-number" data-target="15">15</span>
+            <span class="service-stat-suffix unit-word">placówek</span>
+          </div>
+          <h3 class="service-title">Rebrandingi i remonty lokali</h3>
+          <p class="service-desc">
+            Ekspresowe remonty i liftingi wizualne oddziałów bankowych oraz lokali retail bez przestojów w obsłudze.
+          </p>
+          <ul class="service-list">
+            <li>15 placówek Erste Bank w Wielkopolsce</li>
+            <li>Salony handlowe Deichmann i SMYK</li>
+            <li>Sprawny tryb nocny oraz weekendowy</li>
+            <li>Gładzie Q4, malowanie, G-K i sufity</li>
+          </ul>
+          <a href="#portfolio" class="service-link" data-filter="wnetrza">
+            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 4 (NAPRAWIONY LINK -> cat-serwis!) -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          </div>
+          <div class="service-metric">
+            <span class="service-stat-num stat-number" data-target="200">200</span>
+            <span class="service-stat-suffix">+</span>
+          </div>
+          <h3 class="service-title">Serwis techniczny obiektów</h3>
+          <p class="service-desc">
+            Bieżące utrzymanie techniczne, usuwanie usterek i szybkie interwencje w obiektach komercyjnych i sieciach.
+          </p>
+          <ul class="service-list">
+            <li>Ponad 200 zrealizowanych zleceń serwisu</li>
+            <li>Obsługa sieci handlowych, banków i FM</li>
+            <li>Pilne naprawy budowlano-montażowe</li>
+            <li>Mobilna brygada w całej Wielkopolsce</li>
+          </ul>
+          <a href="#portfolio" class="service-link" data-filter="serwis">
+            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="b2b-scope-note">
+        <i class="fa-solid fa-briefcase"></i>
+        <div>
+          <strong>Profil współpracy:</strong> Działamy głównie dla klientów biznesowych — deweloperów, sieci handlowych, banków i zarządców nieruchomości. Dla klientów indywidualnych przyjmujemy wyłącznie wybrane, <strong>kompleksowe zlecenia pod klucz</strong> (np. generalne remonty mieszkań lub pełne elewacje klinkierowe).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PORTFOLIO SECTION (WYRÓŻNIONE NA WIDOKU + 4 KATEGORIE 1:1) ================= -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-tag">PORTFOLIO REALIZACJI</div>
+        <h2 class="section-heading">Przegląd naszych projektów</h2>
+        <p class="section-subtext">Wybrane kluczowe realizacje B2B oraz pełny podział prac według kategorii.</p>
+      </div>
+
+      <!-- WYRÓŻNIONE REALIZACJE WIDOCZNE OD RAZU -->
+      <div class="featured-portfolio-wrap">
+        <div class="featured-label-row">
+          <div class="featured-label"><i class="fa-solid fa-star"></i> Wybrane realizacje B2B</div>
+          <span class="featured-hint">Kliknij dowolną realizację, aby otworzyć pełną galerię zdjęć i zakres prac</span>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Featured 1: Tefra Koncept (z nowymi zdjęciami 2026!) -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/demo/tefra-iglasta-26.jpg" alt="Tefra Koncept – elewacje z płytek klinkierowych 2026" class="project-img">
+              <div class="project-category-badge klinkier">Deweloperzy • Klinkier</div>
+              <div class="project-overlay">
+                <button class="btn-quick-view" data-project-id="p-tefra-all"><i class="fa-solid fa-eye"></i> Zobacz galerię (6 zdjęć)</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span><i class="fa-solid fa-building"></i> Tefra Koncept</span>
+                <span><i class="fa-solid fa-layer-group"></i> Cykl inwestycji 2025–2026</span>
+              </div>
+              <h3 class="project-title">Tefra Koncept: Elewacje klinkierowe i ogrodzenia na osiedlach domów</h3>
+              <p class="project-snippet">
+                Stała współpraca deweloperska: montaż płytek elewacyjnych, obróbki narożników, glifów i murowanie murków klinkierowych na kolejnych etapach (m.in. T1–T6, ul. Iglasta).
+              </p>
+              <div class="project-tags">
+                <span class="tag">Płytka elewacyjna</span>
+                <span class="tag">Kontrakt B2B</span>
+                <span class="tag">Tefra Koncept</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 2: Dino Polska -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – podbudowy pod recyklomaty" class="project-img">
+              <div class="project-category-badge brukarstwo">Sieci Handlowe • Brukarstwo</div>
+              <div class="project-overlay">
+                <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz galerię (5 zdjęć)</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span><i class="fa-solid fa-shop"></i> Dino Polska</span>
+                <span><i class="fa-solid fa-recycle"></i> 30+ lokalizacji</span>
+              </div>
+              <h3 class="project-title">Dino Polska: Podbudowy i kostka pod recyklomaty</h3>
+              <p class="project-snippet">
+                Korytowanie, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach w całej Wielkopolsce — także w trybie wieczornym i nocnym.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Podbudowa pod obciążenia</span>
+                <span class="tag">Realizacja pod klucz</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured 3: Erste Bank -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/portfolio/erste-bank-2.jpg" alt="Erste Bank – rebranding 15 placówek" class="project-img">
+              <div class="project-category-badge wnetrza">Bankowość • Rebranding</div>
+              <div class="project-overlay">
+                <button class="btn-quick-view" data-project-id="p-erste"><i class="fa-solid fa-eye"></i> Zobacz galerię (4 zdjęcia)</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span><i class="fa-solid fa-building-columns"></i> Erste Bank</span>
+                <span><i class="fa-solid fa-moon"></i> 15 placówek • Tryb nocny</span>
+              </div>
+              <h3 class="project-title">Erste Bank: Rebranding i remonty w 15 oddziałach</h3>
+              <p class="project-snippet">
+                Ponad 1 300 m² odnowionych powierzchni bankowych: gładzie Q4, malowanie w standardzie księgi znaku, sufity kasetonowe i G-K bez zamykania placówek.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Tryb nocny / weekend</span>
+                <span class="tag">Standard Q4</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- 4 UPORZĄDKOWANE KATEGORIE 1:1 Z KARTAMI USŁUG -->
+      <div class="portfolio-categories-container">
+
+        <!-- KATEGORIA 1: ELEWACJE, KLINKIER I OGRODZENIA -->
+        <div class="category-block" id="cat-klinkier">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="klinkier">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-cubes"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Elewacje, Klinkier i Ogrodzenia <span class="cat-count-pill">7 realizacji</span></h3>
+                <p class="cat-description">Płytki elewacyjne dla deweloperów, fasady ceglane, mury klinkierowe oraz renowacje i usuwanie graffiti</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/tefra-t5-t6.jpg" alt="Tefra Koncept – etapy T5, T6 i Iglasta 26" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Deweloperzy</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-tefra-all"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia i opis (6 zdjęć)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building"></i> Tefra Koncept</span>
+                      <span><i class="fa-solid fa-calendar"></i> 2025–2026</span>
+                    </div>
+                    <h3 class="project-title">Tefra Koncept: Kompleksowe elewacje klinkierowe i murki</h3>
+                    <p class="project-snippet">Scalona realizacja na wielu etapach osiedla (T1–T6, ul. Iglasta): płytki elewacyjne, płytki kątowe, spoinowanie i murki wejściowe.</p>
+                    <div class="project-tags">
+                      <span class="tag">Płytki elewacyjne</span>
+                      <span class="tag">Tefra Koncept</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/bartek-kamionki-plytka.jpg" alt="Kamionki – cieniowana płytka klinkierowa" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Nowa realizacja 2026</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-kamionki"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Kamionki</span>
+                      <span><i class="fa-solid fa-cubes"></i> Płytka ceglana</span>
+                    </div>
+                    <h3 class="project-title">Kamionki: Ściana z cieniowanej płytki klinkierowej</h3>
+                    <p class="project-snippet">Precyzyjne klejenie cieniowanej płytki z idealnym zachowaniem geometrii spoin, narożników i równego wiązania murarskiego.</p>
+                    <div class="project-tags">
+                      <span class="tag">Detal rzemieślniczy</span>
+                      <span class="tag">Spoinowanie</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/klinkier-willa-modern-1.jpg" alt="Nowoczesna willa – jasnoszary klinkier" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Elewacje i Klinkier</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-klinkier-szary"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (3 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-house"></i> Willa nowoczesna</span>
+                      <span><i class="fa-solid fa-cubes"></i> Klinkier jasnoszary</span>
+                    </div>
+                    <h3 class="project-title">Nowoczesna willa: Elewacja z jasnoszarego klinkieru</h3>
+                    <p class="project-snippet">Ściany osłonowe z jasnoszarej cegły klinkierowej z pionowym wiązaniem międzykondygnacyjnym i obróbką podcięć.</p>
+                    <div class="project-tags">
+                      <span class="tag">Pionowe wiązanie</span>
+                      <span class="tag">Cegła klinkierowa</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/klinkier-dom-cieniowany-gotowy.jpg" alt="Dom modernistyczny – klinkier cieniowany" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Elewacje i Klinkier</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-klinkier-modern"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (4 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-house"></i> Stan od podstaw</span>
+                      <span><i class="fa-solid fa-cubes"></i> Cegła cieniowana</span>
+                    </div>
+                    <h3 class="project-title">Dom modernistyczny: Cegła klinkierowa cieniowana</h3>
+                    <p class="project-snippet">Realizacja od fundamentów i termoizolacji po kompletną elewację z cieniowanej cegły klinkierowej z pasem ozdobnym.</p>
+                    <div class="project-tags">
+                      <span class="tag">Fasada trójwarstwowa</span>
+                      <span class="tag">Kompleksowo</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/klinkier-dom-jasny-1.jpg" alt="Dom parterowy – jasna cegła klinkierowa" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Elewacje i Klinkier</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-klinkier-jasny-dom"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (4 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-house"></i> Budynek parterowy</span>
+                      <span><i class="fa-solid fa-cubes"></i> Klinkier jasny</span>
+                    </div>
+                    <h3 class="project-title">Elewacja trójwarstwowa z jasnej cegły klinkierowej</h3>
+                    <p class="project-snippet">Montaż termoizolacji, murowanie ścian osłonowych, nadproża, glify okienne i precyzyjne spoinowanie.</p>
+                    <div class="project-tags">
+                      <span class="tag">Klinkier jasny</span>
+                      <span class="tag">Termoizolacja</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <span class="ba-badge">Przed / Po</span>
+                    <img src="images/portfolio/graffiti-glogowska-po.jpg" alt="Poznań ul. Głogowska – usunięcie graffiti i renowacja" class="project-img" loading="lazy">
+                    <div class="project-category-badge klinkier">Renowacja Fasad</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-graffiti"><i class="fa-solid fa-eye"></i> Zobacz Przed / Po (3 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Poznań, ul. Głogowska</span>
+                      <span><i class="fa-solid fa-spray-can-sparkles"></i> Antygraffiti</span>
+                    </div>
+                    <h3 class="project-title">Usuwanie graffiti i renowacja elewacji kamienicy</h3>
+                    <p class="project-snippet">Zmywanie chemiczne i hydrodynamiczne, uzupełnienie struktury tynku, odtworzenie koloru i powłoka antygraffiti.</p>
+                    <div class="project-tags">
+                      <span class="tag">Przed / Po</span>
+                      <span class="tag">Lokale użytkowe</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/ogrodzenie-klinkier-1.jpg" alt="Ogrodzenie osiedla z cegły klinkierowej" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Ogrodzenia Osiedlowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-ogrodzenie-klinkier"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (2 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-border-all"></i> Osiedle domów</span>
+                      <span><i class="fa-solid fa-cubes"></i> Mur klinkierowy</span>
+                    </div>
+                    <h3 class="project-title">Mur z cegły klinkierowej: Ogrodzenie osiedla domów</h3>
+                    <p class="project-snippet">Podbudowa, korekta linii, murowanie wolnostojącego ogrodzenia klinkierowego, spoinowanie i impregnacja hydrofobowa.</p>
+                    <div class="project-tags">
+                      <span class="tag">Ogrodzenia klinkierowe</span>
+                      <span class="tag">Osiedla</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 2: BRUKARSTWO I PODBUDOWY B2B -->
+        <div class="category-block" id="cat-brukarstwo">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="brukarstwo">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-road"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Brukarstwo i Podbudowy B2B <span class="cat-count-pill">4 realizacje</span></h3>
+                <p class="cat-description">Podbudowy pod recyklomaty dla sieci marketów, chodniki techniczne, place i utwardzenia nawierzchni</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – podbudowa pod recyklomat" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz opis (5 zdjęć)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Punkty Dino (Wielkopolska)</span>
+                      <span><i class="fa-solid fa-recycle"></i> 30+ realizacji</span>
+                    </div>
+                    <h3 class="project-title">Dino Polska: Podbudowy pod recyklomaty i automaty</h3>
+                    <p class="project-snippet">Roboty ziemne, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach Dino.</p>
+                    <div class="project-tags">
+                      <span class="tag">Dino Polska</span>
+                      <span class="tag">Kostka przemysłowa</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/biedronka-recyklomat.jpg" alt="Biedronka – podbudowa pod recyklomat" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-biedronka"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Market Biedronka</span>
+                      <span><i class="fa-solid fa-recycle"></i> Punkt recyklingu</span>
+                    </div>
+                    <h3 class="project-title">Biedronka: Utwardzona podbudowa pod recyklomat</h3>
+                    <p class="project-snippet">Korytowanie, zagęszczona podbudowa i kostka z odpowiednimi spadkami odwadniającymi przy elewacji marketu.</p>
+                    <div class="project-tags">
+                      <span class="tag">Biedronka</span>
+                      <span class="tag">Podbudowa</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <span class="ba-badge">Przed / Po</span>
+                    <img src="images/portfolio/gaz-system-kontener-gotowy.jpg" alt="Gaz-System S.A. – chodnik techniczny" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Infrastruktura Strategiczna</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-gaz-system"><i class="fa-solid fa-eye"></i> Zobacz Przed / Po (2 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-industry"></i> Gaz-System S.A.</span>
+                      <span><i class="fa-solid fa-person-walking"></i> Ciągi techniczne</span>
+                    </div>
+                    <h3 class="project-title">Gaz-System S.A.: Ciągi piesze i chodniki techniczne</h3>
+                    <p class="project-snippet">Demontaż starej nawierzchni, podbudowa oraz dojście techniczne z przemysłowej kostki Behaton w reżimie BHP obiektu.</p>
+                    <div class="project-tags">
+                      <span class="tag">Przed / Po</span>
+                      <span class="tag">Gaz-System</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/odolanow-kostka.jpg" alt="Odolanów – kompleksowa kostka brukowa i opaska" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Nowa realizacja 2026</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-odolanow"><i class="fa-solid fa-eye"></i> Zobacz opis i galerię</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Odolanów / Wielkopolska</span>
+                      <span><i class="fa-solid fa-road"></i> Nawierzchnia kompleksowa</span>
+                    </div>
+                    <h3 class="project-title">Odolanów: Kompleksowe utwardzenie, schody i opaski</h3>
+                    <p class="project-snippet">Korytowanie, niwelacja terenu, podbudowa pod ruch kołowy oraz układanie kostki grafitowej ze schodami i opaską wokół budynku.</p>
+                    <div class="project-tags">
+                      <span class="tag">Kostka grafitowa</span>
+                      <span class="tag">Kompleksowo</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 3: LOKALE KOMERCYJNE I WNĘTRZA -->
+        <div class="category-block" id="cat-wnetrza">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="wnetrza">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-paint-roller"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Lokale Komercyjne i Wnętrza <span class="cat-count-pill">4 realizacje</span></h3>
+                <p class="cat-description">Rebrandingi banków i lokali handlowych w trybie nocnym, gładzie Q4 oraz wybrane kompleksowe remonty mieszkań pod klucz</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/erste-bank-2.jpg" alt="Erste Bank – prace wykończeniowe w 15 oddziałach" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-erste"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (4 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building-columns"></i> Erste Bank</span>
+                      <span><i class="fa-solid fa-briefcase"></i> 15 placówek</span>
+                    </div>
+                    <h3 class="project-title">Erste Bank: Prace malarsko-wykończeniowe w 15 oddziałach</h3>
+                    <p class="project-snippet">Kompleksowy lifting oddziałów: szpachlowanie Q4, malowanie w brandingu korporacyjnym, sufity kasetonowe i zabudowy G-K.</p>
+                    <div class="project-tags">
+                      <span class="tag">Erste Bank</span>
+                      <span class="tag">Tryb nocny</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/deichmann-malowanie.jpg" alt="Deichmann – malowanie i wykończenie salonu" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-deichmann"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Salon Deichmann</span>
+                      <span><i class="fa-solid fa-paint-roller"></i> Malowanie retail</span>
+                    </div>
+                    <h3 class="project-title">Deichmann: Malowanie i prace wykończeniowe salonu</h3>
+                    <p class="project-snippet">Szpachlowanie, gładzie i malowanie farbami o podwyższonej odporności na szorowanie w strefie handlowej.</p>
+                    <div class="project-tags">
+                      <span class="tag">Deichmann</span>
+                      <span class="tag">Obiekty handlowe</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/smyk-leszno.jpg" alt="SMYK – prace malarskie i odświeżenie lokali w Lesznie i na Franowie" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Nowa realizacja 2026</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-smyk"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (2 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Sieć SMYK</span>
+                      <span><i class="fa-solid fa-location-dot"></i> Leszno / Poznań Franowo</span>
+                    </div>
+                    <h3 class="project-title">SMYK: Prace malarskie i odświeżenie lokali oraz zaplecza</h3>
+                    <p class="project-snippet">Odnowienie stref sprzedaży, przymierzalni i zaplecza pracowniczego w czynnych salonach sieci SMYK poza godzinami otwarcia.</p>
+                    <div class="project-tags">
+                      <span class="tag">SMYK</span>
+                      <span class="tag">Prace po godzinach</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/remont-mieszkania-1.jpg" alt="Generalny remont mieszkania pod klucz" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wybrane pod klucz</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-remont-klucz"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (3 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-door-open"></i> Mieszkanie pod klucz</span>
+                      <span><i class="fa-solid fa-bath"></i> Kompleksowa realizacja</span>
+                    </div>
+                    <h3 class="project-title">Generalny remont mieszkania „pod klucz”</h3>
+                    <p class="project-snippet">Kompleksowa modernizacja lokalu od instalacji i zabudów G-K po łazienkę, kuchnię i posadzki — jeden wykonawca od A do Z.</p>
+                    <div class="project-tags">
+                      <span class="tag">Pod klucz</span>
+                      <span class="tag">Inwestor prywatny / najem</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 4 (NOWA 1:1!): SERWIS TECHNICZNY I OBSŁUGA SIECI B2B -->
+        <div class="category-block" id="cat-serwis">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="serwis">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Serwis Techniczny i Obsługa Sieci (B2B) <span class="cat-count-pill">3 realizacje + 200+ zleceń</span></h3>
+                <p class="cat-description">Utrzymanie techniczne obiektów komercyjnych, wymiany stolarki, demontaże wysp w galeriach i szybkie naprawy</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/safeproperty-wilkonskich.jpg" alt="Safe Property – prace serwisowe i wykończeniowe Wilkońskich 7" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Zarządzanie Nieruchomościami</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-safeproperty"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building"></i> Safe Property</span>
+                      <span><i class="fa-solid fa-location-dot"></i> Poznań, ul. Wilkońskich</span>
+                    </div>
+                    <h3 class="project-title">Safe Property: Prace serwisowo-wykończeniowe w częściach wspólnych</h3>
+                    <p class="project-snippet">Precyzyjne prace wykończeniowe i naprawcze w strefie komunikacji i wind na obiekcie zarządzanym przez Safe Property.</p>
+                    <div class="project-tags">
+                      <span class="tag">Safe Property</span>
+                      <span class="tag">Facility Management</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/pko-drzwi.jpg" alt="PKO – wymiana drzwi i obróbki w placówce bankowej" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Serwis Bankowy</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-pko"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building-columns"></i> Oddział bankowy (Poznań)</span>
+                      <span><i class="fa-solid fa-door-closed"></i> Stolarka i obróbki</span>
+                    </div>
+                    <h3 class="project-title">Oddział bankowy: Wymiana stolarki drzwiowej z obróbką</h3>
+                    <p class="project-snippet">Demontaż, montaż nowych skrzydeł i ościeżnic wraz z czystym dopasowaniem cokołów i posadzki w czynnym oddziale.</p>
+                    <div class="project-tags">
+                      <span class="tag">Wymiana stolarki</span>
+                      <span class="tag">Prace bezpyłowe</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/erste-avenida.jpg" alt="Erste Bank – Galeria Avenida demontaż wyspy" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Galerie Handlowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-erste-avenida"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-store"></i> Galeria Avenida (Poznań)</span>
+                      <span><i class="fa-solid fa-moon"></i> Prace nocne</span>
+                    </div>
+                    <h3 class="project-title">Erste Bank (Avenida): Demontaż wyspy i oddanie powierzchni</h3>
+                    <p class="project-snippet">Sprawny demontaż zabudowy wyspy sprzedażowej w galerii handlowej i doprowadzenie posadzki do odbioru przez zarządcę centrum.</p>
+                    <div class="project-tags">
+                      <span class="tag">Odbiór galerii</span>
+                      <span class="tag">Prace nocne</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+
+              <div class="service-summary-box">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <div>
+                  <h4>Ponad 200 zrealizowanych zgłoszeń serwisowych dla sieci i zarządców</h4>
+                  <p>
+                    Realizujemy bieżące naprawy budowlano-montażowe (regulacje i naprawy drzwi, malowania naprawcze, uszczelnienia, demontaże reklam i naklejek witrynowych, naprawy płytek i podłoży) m.in. dla obiektów <strong>SMYK, BNP Paribas, Dr.Max, Max Burgers, CityFit, BookingHost oraz Gaz-System</strong>. Szybka wycena, dokumentacja zdjęciowa przed/po do protokołu oraz faktura VAT.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS SECTION (WYKORZYSTANIE process.css!) ================= -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-tag">JAK WSPÓŁPRACUJEMY</div>
+        <h2 class="section-heading">Przejrzysty proces od zapytania do odbioru</h2>
+        <p class="section-subtext">Uporządkowany model współpracy dostosowany do wymogów deweloperów, sieci handlowych i działów technicznych.</p>
+      </div>
+
+      <div class="process-steps">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <h4>Zapytanie lub przedmiar</h4>
+          <p>Przesyłasz krótki opis, zdjęcia lub przedmiar na maila albo przez formularz. Wstępnie potwierdzamy termin i zakres.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <h4>Wizja lokalna i wycena</h4>
+          <p>Oglądamy obiekt w Wielkopolsce i przesyłamy konkretną kalkulację (zwykle w 24–48h) wraz z jasnym harmonogramem.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <h4>Realizacja bez przestojów</h4>
+          <p>Wchodzimy na obiekt w ustalonym oknie (również nocą lub w weekendy), zachowując porządek i standardy BHP.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <h4>Odbiór, FV i gwarancja</h4>
+          <p>Przekazujemy gotowy zakres protokołem odbioru (z dokumentacją foto), wystawiamy fakturę VAT i udzielamy pisemnej gwarancji.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT & B2B REGISTRY ================= -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info-panel">
+        <div class="section-tag">SKONTAKTUJ SIĘ</div>
+        <h2 class="section-heading">Porozmawiajmy o Twojej inwestycji</h2>
+        <p class="lead-text">
+          Szukasz rzetelnego podwykonawcy na elewację, podbudowy pod recyklomaty, rebranding lokalu lub stały serwis techniczny? Zadzwoń bezpośrednio lub wyślij zapytanie.
+        </p>
+
+        <div class="contact-details-list">
+          <div class="contact-row">
+            <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="c-label">Zadzwoń bezpośrednio</span>
+              <a href="tel:+48572533862" class="c-val">+48 572 533 862</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="c-label">Napisz e-mail (zapytania / przedmiary)</span>
+              <a href="mailto:kontakt@muraven.pl" class="c-val">kontakt@muraven.pl</a>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="c-label">Obszar działania</span>
+              <span class="c-val">Wielkopolska (większe kontrakty B2B: cała Polska)</span>
+            </div>
+          </div>
+
+          <div class="contact-row">
+            <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <span class="c-label">Godziny kontaktu</span>
+              <span class="c-val">Poniedziałek – Sobota: 7:00 – 18:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- NOWY BOKS DANYCH REJESTROWYCH B2B (wypełnia pustą przestrzeń i buduje zaufanie) -->
+        <div class="company-registry-card">
+          <h4><i class="fa-solid fa-file-contract"></i> Dane rejestrowe i formalne (B2B)</h4>
+          <div class="registry-grid">
+            <div class="registry-item">
+              <span>Nazwa firmy</span>
+              <strong>Muraven <span class="placeholder-tag">Uzupełnij pełną nazwę</span></strong>
+            </div>
+            <div class="registry-item">
+              <span>NIP</span>
+              <strong><span class="placeholder-tag">Uzupełnij NIP</span></strong>
+            </div>
+            <div class="registry-item">
+              <span>Polisa OC wykonawcy</span>
+              <strong>Aktywna <span class="placeholder-tag">np. 500 000 zł</span></strong>
+            </div>
+            <div class="registry-item">
+              <span>Rozliczenia i gwarancja</span>
+              <strong>Faktura VAT • Pisemna gwarancja</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Contact Form -->
+      <div class="contact-form-panel">
+        <div class="form-wrapper-card">
+          <h3>Zapytanie ofertowe / wycena</h3>
+          <p class="form-sub">Opisz krótko zakres prac — wrócimy z odpowiedzią i wstępną wyceną w ciągu 24h.</p>
+
+          <form id="demo-contact-form" class="main-form">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-name">Imię i nazwisko / Firma *</label>
+                <input type="text" id="contact-name" name="name" placeholder="Jan Kowalski / Nazwa firmy" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Telefon kontaktowy *</label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="+48 123 456 789" maxlength="15" required>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="contact-email">Adres e-mail</label>
+                <input type="email" id="contact-email" name="email" placeholder="jan@firma.pl">
+              </div>
+              <div class="form-group">
+                <label for="contact-service">Rodzaj prac *</label>
+                <div class="select-wrapper">
+                  <select id="contact-service" name="service" required>
+                    <option value="" disabled selected hidden>Wybierz kategorię...</option>
+                    <option value="klinkier">Elewacje klinkierowe i płytki</option>
+                    <option value="brukarstwo">Podbudowy pod recyklomaty / Brukarstwo B2B</option>
+                    <option value="rebranding">Rebranding / Remont lokalu komercyjnego</option>
+                    <option value="serwis">Serwis techniczny obiektu / Obsługa sieci</option>
+                    <option value="remont-klucz">Kompleksowy remont mieszkania pod klucz</option>
+                    <option value="inne">Inne prace specjalistyczne</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-chevron" aria-hidden="true"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamiczny wybór preferowanego terminu (nigdy już przeterminowanych miesięcy!) -->
+            <div class="form-group form-term-group">
+              <label class="term-label">
+                <i class="fa-regular fa-clock"></i> Preferowany termin realizacji / rozpoczęcia prac:
+              </label>
+              <div class="term-tiles-grid" id="term-tiles-grid">
+                <button type="button" class="term-tile active" data-term="Pilne / Od zaraz (1-2 tyg.)">
+                  <div class="tile-icon"><i class="fa-solid fa-bolt"></i></div>
+                  <div class="tile-text">
+                    <span class="tile-title">Pilne / Od zaraz</span>
+                    <span class="tile-sub">W ciągu najbliższych 1–2 tygodni</span>
+                  </div>
+                </button>
+
+                <button type="button" class="term-tile" data-term="W ciągu 1-2 miesięcy">
+                  <div class="tile-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                  <div class="tile-text">
+                    <span class="tile-title">W ciągu 1–2 miesięcy</span>
+                    <span class="tile-sub">Standardowy horyzont planowania</span>
+                  </div>
+                </button>
+
+                <button type="button" class="term-tile" data-term="Wskaż miesiąc" data-toggle-months="true">
+                  <div class="tile-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                  <div class="tile-text">
+                    <span class="tile-title">Wskaż miesiąc</span>
+                    <span class="tile-sub">Wybierz konkretny miesiąc startu</span>
+                  </div>
+                </button>
+
+                <button type="button" class="term-tile" data-term="Termin elastyczny">
+                  <div class="tile-icon"><i class="fa-solid fa-handshake"></i></div>
+                  <div class="tile-text">
+                    <span class="tile-title">Elastyczny</span>
+                    <span class="tile-sub">Dopasujemy do harmonogramu</span>
+                  </div>
+                </button>
+              </div>
+
+              <div class="term-months-wrapper" id="term-months-wrapper" style="display: none;">
+                <span class="term-months-caption">Wybierz orientacyjny miesiąc rozpoczęcia prac (generowane automatycznie):</span>
+                <div class="months-pill-grid" id="months-pill-grid"></div>
+              </div>
+
+              <input type="hidden" id="contact-term" name="preferred_term" value="Pilne / Od zaraz (1-2 tyg.)">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-location">Lokalizacja inwestycji &amp; Orientacyjny metraż</label>
+              <input type="text" id="contact-location" name="location" placeholder="np. Poznań, ok. 250 m² płytki elewacyjnej">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Opis projektu / Zakres prac *</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Opisz krótko zakres prac, wymagania obiektu lub termin..." required></textarea>
+            </div>
+
+            <div class="form-files-hint">
+              <i class="fa-solid fa-paperclip"></i>
+              <span>Masz przedmiar, rzut lub zdjęcia? Wyślij je od razu na <a href="mailto:kontakt@muraven.pl">kontakt@muraven.pl</a> — przyspieszy to wycenę.</span>
+            </div>
+
+            <div class="form-checkbox-group">
+              <input type="checkbox" id="contact-consent" required>
+              <label for="contact-consent">Wyrażam zgodę na kontakt telefoniczny lub mailowy w celu przygotowania oferty (zgodnie z <a href="#" id="open-privacy-inline" style="color:var(--color-accent);text-decoration:underline;">Polityką prywatności</a>).</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-btn">
+              <span>Wyślij zapytanie ofertowe (podgląd DEMO)</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div id="form-feedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col brand-col">
+        <div class="brand-logo footer-logo">
+          <img src="images/logo-muraven-light.png" alt="Muraven" class="footer-logo-img">
+        </div>
+        <p class="footer-desc">
+          Elewacje klinkierowe • Prace budowlane B2B • Serwis obiektów.<br>
+          Sprawdzony podwykonawca dla deweloperów, sieci handlowych i biznesu.
+        </p>
+        <p class="footer-copy">&copy; 2026 Muraven • NIP: [do uzupełnienia] • Wszystkie prawa zastrzeżone.</p>
+        <div class="footer-legal-links">
+          <a href="#" id="open-privacy-modal"><i class="fa-solid fa-shield-halved"></i> Polityka prywatności</a>
+          <a href="#" id="open-cookie-settings"><i class="fa-solid fa-cookie-bite"></i> Ustawienia plików cookies</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nawigacja</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Strona główna</a></li>
+          <li><a href="#services">Usługi</a></li>
+          <li><a href="#portfolio">Realizacje</a></li>
+          <li><a href="#process">Współpraca</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <a href="tel:+48572533862">
+              <i class="fa-solid fa-phone"></i> +48 572 533 862
+            </a>
+          </li>
+          <li>
+            <a href="mailto:kontakt@muraven.pl">
+              <i class="fa-solid fa-envelope"></i> kontakt@muraven.pl
+            </a>
+          </li>
+          <li>
+            <span>
+              <i class="fa-solid fa-location-dot"></i> Obszar działania: Wielkopolska
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT DETAIL MODAL ================= -->
+  <div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Zamknij">&times;</button>
+      <div class="modal-content-body" id="modal-content-body"></div>
+    </div>
+  </div>
+
+  <!-- ================= PRIVACY POLICY MODAL ================= -->
+  <div class="project-modal" id="privacy-modal" aria-hidden="true">
+    <div class="modal-backdrop" id="privacy-backdrop"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" style="max-width: 680px;">
+      <button class="modal-close-btn" id="privacy-close-btn" aria-label="Zamknij">&times;</button>
+      <div class="modal-content-body">
+        <div class="modal-cat-badge">RODO / Prywatność</div>
+        <h2 class="modal-title" style="margin-bottom:14px;">Polityka prywatności</h2>
+        <p style="font-size:0.9rem;margin-bottom:12px;">
+          Administratorem danych osobowych przesyłanych przez formularz kontaktowy na stronie <strong>www.muraven.pl</strong> jest <strong>Muraven [pełna nazwa firmy, adres, NIP]</strong>, e-mail: <a href="mailto:kontakt@muraven.pl" style="color:var(--color-accent);">kontakt@muraven.pl</a>.
+        </p>
+        <p style="font-size:0.9rem;margin-bottom:12px;">
+          Dane podane w formularzu (imię, firma, numer telefonu, adres e-mail, opis inwestycji) przetwarzane są wyłącznie w celu udzielenia odpowiedzi na zapytanie ofertowe i przygotowania wyceny (art. 6 ust. 1 lit. b oraz f RODO).
+        </p>
+        <p style="font-size:0.9rem;margin-bottom:0;">
+          Strona korzysta z Google Analytics 4 w trybie Consent Mode v2 w celach statystycznych. Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania — napisz na <strong>kontakt@muraven.pl</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MOBILE STICKY BAR ================= -->
+  <aside class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Szybki kontakt">
+    <a href="tel:+48572533862" class="mobile-bar-btn btn-call">
+      <i class="fa-solid fa-phone"></i>
+      <span>Zadzwoń</span>
+    </a>
+    <a href="#contact" class="mobile-bar-btn btn-quote">
+      <i class="fa-solid fa-paper-plane"></i>
+      <span>Kontakt</span>
+    </a>
+  </aside>
+
+  <!-- ================= DEMO SCRIPTS ================= -->
+  <script src="js/projects-data.js"></script>
+  <script>
+    // Rozszerzenie bazy realizacji o nowe projekty 2026 z Panelu Muraven (wyłącznie dla DEMO)
+    Object.assign(projectDetailsData, {
+      'p-tefra-all': {
+        title: 'Tefra Koncept: Kompleksowe elewacje klinkierowe i ogrodzenia (2025–2026)',
+        category: 'Deweloperzy • Elewacje i Klinkier',
+        location: 'Osiedla mieszkaniowe Tefra Koncept (Wiry, ul. Iglasta)',
+        timeline: 'Stała współpraca wieloetapowa',
+        images: [
+          'images/demo/tefra-iglasta-26.jpg',
+          'images/demo/tefra-t5-t6.jpg',
+          'images/portfolio/tefra-budynek1-1.jpg',
+          'images/portfolio/tefra-blizniak-1.jpg',
+          'images/portfolio/tefra-dom-ogrodzenie-1.jpg',
+          'images/portfolio/tefra-parterowy-1.jpg'
+        ],
+        scope: [
+          'Przygotowanie podłoża i montaż płytek elewacyjnych na kolejnych etapach (T1–T6, Iglasta 26)',
+          'Precyzyjne wykończenie narożników i glifów płytkami kątowymi',
+          'Murowanie murków wejściowych, słupków i ogrodzeń frontowych z klinkieru',
+          'Fugowanie spoin i zabezpieczenie hydrofobowe lica'
+        ],
+        description: 'Wieloetapowa współpraca podwykonawcza dla dewelopera Tefra Koncept. Powtarzalna jakość wykończenia fasad klinkierowych i terminowe oddawanie kolejnych budynków zgodnie z harmonogramem inwestycji.'
+      },
+      'p-kamionki': {
+        title: 'Kamionki: Ściana z cieniowanej płytki klinkierowej',
+        category: 'Elewacje i Klinkier (2026)',
+        location: 'Kamionki k. Poznania',
+        timeline: 'Realizacja 2026',
+        images: ['images/demo/bartek-kamionki-plytka.jpg'],
+        scope: [
+          'Gruntowanie i precyzyjne trasowanie poziomów',
+          'Klejenie cieniowanej płytki klinkierowej z równym wiązaniem',
+          'Ręczne spoinowanie i czyszczenie lica'
+        ],
+        description: 'Precyzyjny montaż cieniowanej płytki ceglanej z naciskiem na idealne linie fug i estetykę narożników.'
+      },
+      'p-odolanow': {
+        title: 'Odolanów: Kompleksowe utwardzenie, schody i opaski',
+        category: 'Brukarstwo i Nawierzchnie (2026)',
+        location: 'Odolanów / Wielkopolska',
+        timeline: 'Realizacja pod klucz',
+        images: [
+          'images/demo/odolanow-kostka.jpg',
+          'images/portfolio/podjazd-grafit-dom-gotowy.jpg',
+          'images/portfolio/podjazd-grafit-schody.jpg'
+        ],
+        scope: [
+          'Korytowanie, niwelacja i zagęszczona podbudowa pod ruch kołowy',
+          'Montaż obrzeży i opaski odwadniającej wokół budynku',
+          'Ułożenie grafitowej kostki brukowej oraz wykonanie schodów wejściowych'
+        ],
+        description: 'Kompleksowe wykonanie nawierzchni brukowej, opasek i schodów z zachowaniem spadków odwadniających.'
+      },
+      'p-smyk': {
+        title: 'SMYK: Prace malarskie i odświeżenie lokali oraz zaplecza',
+        category: 'Lokale Komercyjne • Retail (2026)',
+        location: 'Leszno oraz Poznań Franowo',
+        timeline: 'Prace poza godzinami otwarcia',
+        images: [
+          'images/demo/smyk-leszno.jpg',
+          'images/demo/smyk-franowo.jpg'
+        ],
+        scope: [
+          'Zabezpieczenie stref sprzedaży, regałów i ekspozycji',
+          'Naprawy ubytków, szpachlowanie i malowanie stref klienta oraz zaplecza',
+          'Realizacja w reżimie czystości bez przerywania pracy sklepów'
+        ],
+        description: 'Prace malarsko-odświeżeniowe w czynnych salonach sieci SMYK w Lesznie i na poznańskim Franowie.'
+      },
+      'p-safeproperty': {
+        title: 'Safe Property: Prace serwisowo-wykończeniowe w częściach wspólnych',
+        category: 'Serwis Techniczny • Zarządzanie Nieruchomościami',
+        location: 'Poznań, ul. Wilkońskich 7',
+        timeline: 'Realizacja 2026',
+        images: ['images/demo/safeproperty-wilkonskich.jpg'],
+        scope: [
+          'Prace naprawcze i wykończeniowe w strefie wejściowej oraz przy szybie windowym',
+          'Zachowanie czystości i ciągłości ruchu mieszkańców / najemców',
+          'Odbiór prac z dokumentacją fotograficzną'
+        ],
+        description: 'Interwencja wykończeniowo-serwisowa zrealizowana na zlecenie zarządcy nieruchomości Safe Property.'
+      },
+      'p-pko': {
+        title: 'Oddział bankowy: Wymiana stolarki drzwiowej z obróbką',
+        category: 'Serwis Techniczny • Bankowość',
+        location: 'Poznań, os. Bolesława Śmiałego',
+        timeline: 'Realizacja 2026',
+        images: ['images/demo/pko-drzwi.jpg'],
+        scope: [
+          'Demontaż uszkodzonej stolarki i montaż nowych drzwi z ościeżnicą',
+          'Precyzyjne spasowanie cokołów płytkowych i estetyczne wykończenie styków',
+          'Prace wykonane czysto i terminowo w czynnej placówce'
+        ],
+        description: 'Wymiana drzwi i prace wykończeniowe w oddziale bankowym z zachowaniem najwyższego rygoru estetyki.'
+      },
+      'p-erste-avenida': {
+        title: 'Erste Bank (Galeria Avenida): Demontaż wyspy i oddanie powierzchni',
+        category: 'Serwis Techniczny • Galerie Handlowe',
+        location: 'Poznań, Galeria Avenida',
+        timeline: 'Tryb nocny',
+        images: ['images/demo/erste-avenida.jpg'],
+        scope: [
+          'Nocny demontaż zabudowy wyspy sprzedażowej zgodnie z regulaminem galerii',
+          'Zabezpieczenie instalacji i doprowadzenie posadzki do stanu pierwotnego',
+          'Bezproblemowy odbiór techniczny przez administrację obiektu'
+        ],
+        description: 'Sprawny demontaż punktu w czynnej galerii handlowej i przygotowanie powierzchni do bezusterkowego odbioru.'
+      }
+    });
+
+    // Dynamiczne generowanie 6 kolejnych miesięcy od bieżącej daty (koniec z przeterminowanymi datami!)
+    document.addEventListener('DOMContentLoaded', () => {
+      const monthNames = ['Styczeń','Luty','Marzec','Kwiecień','Maj','Czerwiec','Lipiec','Sierpień','Wrzesień','Październik','Listopad','Grudzień'];
+      const grid = document.getElementById('months-pill-grid');
+      const hiddenTermInput = document.getElementById('contact-term');
+      if (grid) {
+        const now = new Date();
+        for (let i = 1; i <= 6; i++) {
+          const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+          const label = `${monthNames[d.getMonth()]} ${d.getFullYear()}`;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'month-pill' + (i === 1 ? ' active' : '');
+          btn.setAttribute('data-month', label);
+          btn.textContent = label;
+          btn.addEventListener('click', () => {
+            grid.querySelectorAll('.month-pill').forEach(p => p.classList.remove('active'));
+            btn.classList.add('active');
+            if (hiddenTermInput) hiddenTermInput.value = 'Wskazany miesiąc: ' + label;
+          });
+          grid.appendChild(btn);
+        }
+      }
+
+      // Kafelki terminu
+      const termTiles = document.querySelectorAll('.term-tile');
+      const termMonthsWrapper = document.getElementById('term-months-wrapper');
+      termTiles.forEach(tile => {
+        tile.addEventListener('click', () => {
+          termTiles.forEach(t => t.classList.remove('active'));
+          tile.classList.add('active');
+          const isMonths = tile.getAttribute('data-toggle-months') === 'true';
+          if (isMonths) {
+            if (termMonthsWrapper) termMonthsWrapper.style.display = 'block';
+            const activeM = grid?.querySelector('.month-pill.active')?.getAttribute('data-month') || '';
+            if (hiddenTermInput) hiddenTermInput.value = 'Wskazany miesiąc: ' + activeM;
+          } else {
+            if (termMonthsWrapper) termMonthsWrapper.style.display = 'none';
+            if (hiddenTermInput) hiddenTermInput.value = tile.getAttribute('data-term') || '';
+          }
+        });
+      });
+
+      // Symulacja wysyłki w wersji DEMO (żeby nie wysyłać testowych śmieci na maila)
+      const demoForm = document.getElementById('demo-contact-form');
+      const feedback = document.getElementById('form-feedback');
+      if (demoForm && feedback) {
+        demoForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          feedback.className = 'form-feedback success';
+          feedback.style.display = 'block';
+          feedback.innerHTML = '<i class="fa-solid fa-circle-check"></i> To jest podgląd DEMO — na docelowej stronie to zapytanie zostanie wysłane prosto na kontakt@muraven.pl i zliczone w Google Analytics.';
+        });
+      }
+
+      // Modal Polityki prywatności
+      const pModal = document.getElementById('privacy-modal');
+      const openPrivacy = (e) => {
+        e.preventDefault();
+        pModal.classList.add('open');
+        pModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      };
+      const closePrivacy = () => {
+        pModal.classList.remove('open');
+        pModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      };
+      document.getElementById('open-privacy-modal')?.addEventListener('click', openPrivacy);
+      document.getElementById('open-privacy-inline')?.addEventListener('click', openPrivacy);
+      document.getElementById('privacy-close-btn')?.addEventListener('click', closePrivacy);
+      document.getElementById('privacy-backdrop')?.addEventListener('click', closePrivacy);
+    });
+  </script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/modal.js"></script>
+  <script>
+    // Ulepszony scrollspy (poprawnie przełącza na "Kontakt" u dołu strony) + menu mobilne
+    document.addEventListener('DOMContentLoaded', () => {
+      const siteHeader = document.getElementById('site-header');
+      const mobileToggle = document.getElementById('mobile-toggle');
+      const navLinks = document.getElementById('nav-links');
+      const navBackdrop = document.getElementById('nav-backdrop');
+      const navItems = document.querySelectorAll('.nav-links a[href^="#"]');
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+
+      const closeMenu = () => {
+        navLinks?.classList.remove('open');
+        navBackdrop?.classList.remove('open');
+        document.body.classList.remove('menu-open');
+      };
+      mobileToggle?.addEventListener('click', () => {
+        navLinks?.classList.toggle('open');
+        navBackdrop?.classList.toggle('open');
+        document.body.classList.toggle('menu-open');
+      });
+      navBackdrop?.addEventListener('click', closeMenu);
+      navItems.forEach(a => a.addEventListener('click', closeMenu));
+
+      const updateNav = () => {
+        if (window.scrollY > 30) siteHeader?.classList.add('scrolled');
+        else siteHeader?.classList.remove('scrolled');
+
+        const atBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 80);
+        let currentId = 'home';
+        if (atBottom) {
+          currentId = 'contact';
+        } else {
+          const pos = window.scrollY + 170;
+          for (const sec of sections) {
+            if (pos >= sec.offsetTop) currentId = sec.id;
+          }
+        }
+        navItems.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+        });
+      };
+      window.addEventListener('scroll', updateNav, { passive: true });
+      updateNav();
+    });
+  </script>
+</body>
+</html>
