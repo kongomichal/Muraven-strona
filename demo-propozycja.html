@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DEMO PROPOZYCJA | Muraven — Elewacje klinkierowe, Prace budowlane B2B i Serwis obiektów</title>
+  <title>DEMO PROPOZYCJA | Muraven — Serwis Techniczny Obiektów Komercyjnych, Sieci Handlowych i Prace Budowlane B2B</title>
   <meta name="robots" content="noindex, nofollow">
 
   <!-- Google Fonts -->
@@ -100,7 +100,7 @@
     .hero-meta-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 14px 20px;
       margin-top: 28px;
       padding-top: 20px;
       border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -129,6 +129,23 @@
     }
 
     /* Czystsze odstępy w kartach usług (usunięcie pustych dziur) */
+    .service-card-featured {
+      border-color: rgba(212, 35, 116, 0.35);
+      background-color: #ffffff;
+      box-shadow: 0 8px 24px rgba(18, 35, 48, 0.07);
+    }
+    .service-featured-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-accent);
+      background-color: rgba(212, 35, 116, 0.08);
+      border: 1px solid rgba(212, 35, 116, 0.25);
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      white-space: nowrap;
+    }
     .service-list {
       gap: 10px;
     }
@@ -144,12 +161,12 @@
       margin-left: 2px;
     }
 
-    /* Dyskretny komunikat o profilu B2B vs wybrane zlecenia prywatne */
+    /* Dyskretny komunikat o profilu B2B / serwis vs wybrane zlecenia prywatne */
     .b2b-scope-note {
       margin-top: 32px;
       background: #f8fafc;
       border: 1px solid var(--color-card-border);
-      border-left: 4px solid var(--color-primary);
+      border-left: 4px solid var(--color-accent);
       border-radius: var(--radius-md);
       padding: 16px 22px;
       display: flex;
@@ -159,7 +176,7 @@
       color: var(--color-text-muted);
     }
     .b2b-scope-note i {
-      color: var(--color-cyan);
+      color: var(--color-accent);
       font-size: 1.2rem;
       flex-shrink: 0;
     }
@@ -228,7 +245,7 @@
       vertical-align: middle;
     }
 
-    /* Boks podsumowania serwisu technicznego w kategorii 4 */
+    /* Boks podsumowania serwisu technicznego w kategorii 1 */
     .service-summary-box {
       margin-top: 22px;
       background: #f8fafc;
@@ -372,7 +389,7 @@
     <div class="demo-banner-inner">
       <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
         <span class="demo-pill"><i class="fa-solid fa-flask"></i> Wersja DEMO (propozycja)</span>
-        <span>Wizytówka B2B po zmianach z audytu — obecna strona główna pozostaje bez zmian.</span>
+        <span>Wizytówka B2B z naciskiem na serwis techniczny i obsługę obiektów — obecna strona główna pozostaje bez zmian.</span>
       </div>
       <a href="index.html" class="demo-back-link">
         <i class="fa-solid fa-arrow-left"></i> Wróć do obecnej wersji
@@ -434,37 +451,38 @@
     </div>
   </header>
 
-  <!-- ================= HERO SECTION (100% B2B WIZYTÓWKA) ================= -->
+  <!-- ================= HERO SECTION (SERWIS TECHNICZNY B2B) ================= -->
   <section class="hero-section" id="home">
     <div class="hero-bg-overlay"></div>
     <div class="container hero-container">
       <div class="hero-content">
         <div class="hero-b2b-kicker">
-          <i class="fa-solid fa-building"></i> Partner wykonawczy B2B • Wielkopolska
+          <i class="fa-solid fa-screwdriver-wrench"></i> Serwis techniczny &amp; obsługa obiektów B2B • Wielkopolska
         </div>
         <h1 class="hero-title">
-          Sprawdzony podwykonawca<br>
-          <span class="gradient-text">dla deweloperów i biznesu.</span>
+          Serwis techniczny<br>
+          <span class="gradient-text">dla sieci, banków i biznesu.</span>
         </h1>
         <p class="hero-description">
-          Specjalizujemy się w montażu <strong>płytek elewacyjnych</strong>, podbudowach dla sieci handlowych, rebrandingach lokali oraz <strong>serwisie technicznym obiektów komercyjnych</strong>. Terminowo, na jasnych zasadach i bez pośredników.
+          Zapewniamy <strong>bieżące utrzymanie techniczne, szybkie naprawy i modernizacje</strong> w czynnych lokalach handlowych, placówkach bankowych oraz obiektach deweloperskich. Realizujemy także rebrandingi, podbudowy pod recyklomaty oraz prace elewacyjne i klinkierowe.
         </p>
 
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary">
-            <span>Zapytanie ofertowe / Kontakt</span>
+            <span>Zgłoś zlecenie / Zapytanie B2B</span>
             <i class="fa-solid fa-arrow-right"></i>
           </a>
           <a href="#portfolio" class="btn btn-secondary">
-            <span>Zobacz realizacje</span>
+            <span>Zakres serwisu i realizacje</span>
             <i class="fa-solid fa-images"></i>
           </a>
         </div>
 
         <div class="hero-meta-strip">
-          <span><i class="fa-solid fa-check"></i> Faktura VAT &amp; polisa OC</span>
+          <span><i class="fa-solid fa-check"></i> 200+ zrealizowanych zgłoszeń</span>
+          <span><i class="fa-solid fa-check"></i> Reakcja 24–48h</span>
           <span><i class="fa-solid fa-check"></i> Prace nocne i weekendowe</span>
-          <span><i class="fa-solid fa-check"></i> Odbiory protokołem</span>
+          <span><i class="fa-solid fa-check"></i> Raport foto + FV</span>
         </div>
       </div>
 
@@ -474,20 +492,20 @@
             <div class="trust-header-bar">
               <h3 class="trust-header-title">
                 <i class="fa-solid fa-shield-halved"></i>
-                Standard Wykonawczy
+                Standard Obsługi B2B
               </h3>
             </div>
             <p class="trust-header-desc">
-              Konkretne warunki, brak pośredników i pełna decyzyjność na miejscu robót.
+              Jedna mobilna ekipa od pilnej usterki po kompleksowy remont lokalu — bez pośredników.
             </p>
           </div>
 
           <div class="trust-card-list">
             <div class="trust-item">
-              <div class="trust-icon"><i class="fa-solid fa-user-check"></i></div>
+              <div class="trust-icon"><i class="fa-solid fa-truck-fast"></i></div>
               <div class="trust-text">
-                <strong>Bezpośredni kontakt z wykonawcą</strong>
-                <span>Rozmawiasz bezpośrednio z osobą kierującą pracami, bez zbędnych pośredników.</span>
+                <strong>Szybka reakcja i mobilna brygada</strong>
+                <span>Sprawny dojazd na zgłoszenia serwisowe i usterki na terenie całej Wielkopolski.</span>
               </div>
             </div>
 
@@ -495,7 +513,15 @@
               <div class="trust-icon"><i class="fa-solid fa-clock"></i></div>
               <div class="trust-text">
                 <strong>Prace nocne i weekendowe</strong>
-                <span>Elastyczny harmonogram bez przestojów i paraliżu na czynnych obiektach handlowych.</span>
+                <span>Działamy poza godzinami otwarcia, bez przestojów na czynnych obiektach handlowych.</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon"><i class="fa-solid fa-camera"></i></div>
+              <div class="trust-text">
+                <strong>Dokumentacja foto i protokół</strong>
+                <span>Po każdym zgłoszeniu przekazujemy zdjęcia przed/po oraz czytelny protokół odbioru.</span>
               </div>
             </div>
 
@@ -503,15 +529,7 @@
               <div class="trust-icon"><i class="fa-solid fa-file-shield"></i></div>
               <div class="trust-text">
                 <strong>Polisa OC i faktura VAT</strong>
-                <span>Ubezpieczenie OC wykonawcy, rzetelne umowy i pełne rozliczenia formalne.</span>
-              </div>
-            </div>
-
-            <div class="trust-item">
-              <div class="trust-icon"><i class="fa-solid fa-location-dot"></i></div>
-              <div class="trust-text">
-                <strong>Szybka reakcja w Wielkopolsce</strong>
-                <span>Sprawny dojazd na pilne zgłoszenia serwisowe i terminowa realizacja etapów.</span>
+                <span>Ubezpieczenie OC wykonawcy, przejrzyste wyceny i pełne rozliczenia formalne B2B.</span>
               </div>
             </div>
           </div>
@@ -524,7 +542,7 @@
   <section class="partners-section">
     <div class="container">
       <div class="partners-title-wrapper">
-        <p class="partners-subtitle">ZAUFALI NAM LIDERZY BRANŻY I NAJWIĘKSZE SIECI W POLSCE</p>
+        <p class="partners-subtitle">OBSŁUGUJEMY LIDERÓW BRANŻY, SIECI HANDLOWE I ZARZĄDCÓW NIERUCHOMOŚCI</p>
       </div>
       <div class="logos-track">
         <div class="partner-logo-item" title="Dino Polska">
@@ -570,7 +588,7 @@
     </div>
   </section>
 
-  <!-- ================= SERVICES SECTION (4 FILARY B2B 1:1 Z PORTFOLIO) ================= -->
+  <!-- ================= SERVICES SECTION (SERWIS TECHNICZNY NA 1. MIEJSCU) ================= -->
   <section class="services-section" id="services">
     <div class="container">
       <div class="section-header-center">
@@ -579,55 +597,32 @@
       </div>
 
       <div class="services-grid">
-        <!-- Service 1 -->
-        <div class="service-card">
+        <!-- Service 1 (GŁÓWNY FILAR): Serwis techniczny obiektów -->
+        <div class="service-card service-card-featured">
           <div class="service-card-top">
-            <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <span class="service-featured-badge">Główny filar</span>
           </div>
           <div class="service-metric">
-            <span class="service-stat-num stat-number" data-target="2000">2000</span>
-            <span class="service-stat-suffix">+ m²</span>
-          </div>
-          <h3 class="service-title">Płytki elewacyjne i klinkier</h3>
-          <p class="service-desc">
-            Montaż płytek elewacyjnych oraz murowanie klinkieru i ogrodzeń na inwestycjach deweloperskich i komercyjnych.
-          </p>
-          <ul class="service-list">
-            <li>Montaż płytek na elewacjach budynków</li>
-            <li>Murowanie cegły klinkierowej i ogrodzeń</li>
-            <li>Precyzyjne fugowanie i spoinowanie</li>
-            <li>Hydrofobizacja i renowacja fasad</li>
-          </ul>
-          <a href="#portfolio" class="service-link" data-filter="klinkier">
-            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <!-- Service 2 -->
-        <div class="service-card">
-          <div class="service-card-top">
-            <div class="service-icon"><i class="fa-solid fa-recycle"></i></div>
-          </div>
-          <div class="service-metric">
-            <span class="service-stat-num stat-number" data-target="30">30</span>
+            <span class="service-stat-num stat-number" data-target="200">200</span>
             <span class="service-stat-suffix">+</span>
           </div>
-          <h3 class="service-title">Podbudowy pod recyklomaty</h3>
+          <h3 class="service-title">Serwis techniczny obiektów (B2B)</h3>
           <p class="service-desc">
-            Prace ziemne, korytowanie i utwardzanie nawierzchni pod automaty recyklingowe i ciągi techniczne dla sieci.
+            Bieżące utrzymanie techniczne, usuwanie usterek i szybkie interwencje w obiektach komercyjnych i sieciach.
           </p>
           <ul class="service-list">
-            <li>Ponad 30 punktów Dino i Biedronka</li>
-            <li>Podbudowy z kruszywa pod obciążenia</li>
-            <li>Montaż obrzeży i krawężników drogowych</li>
-            <li>Utwardzenia nawierzchni i chodniki B2B</li>
+            <li>Obsługa sieci handlowych, banków i FM</li>
+            <li>Naprawy drzwi, regulacje, okładziny i silikony</li>
+            <li>Malowania naprawcze i demontaże w galeriach</li>
+            <li>Raport foto przed/po i reakcja 24–48h</li>
           </ul>
-          <a href="#portfolio" class="service-link" data-filter="brukarstwo">
+          <a href="#portfolio" class="service-link" data-filter="serwis">
             <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
 
-        <!-- Service 3 -->
+        <!-- Service 2: Rebrandingi i remonty lokali -->
         <div class="service-card">
           <div class="service-card-top">
             <div class="service-icon"><i class="fa-solid fa-building-columns"></i></div>
@@ -641,7 +636,7 @@
             Ekspresowe remonty i liftingi wizualne oddziałów bankowych oraz lokali retail bez przestojów w obsłudze.
           </p>
           <ul class="service-list">
-            <li>15 placówek Erste Bank w Wielkopolsce</li>
+            <li>15 oddziałów Erste Bank w Wielkopolsce</li>
             <li>Salony handlowe Deichmann i SMYK</li>
             <li>Sprawny tryb nocny oraz weekendowy</li>
             <li>Gładzie Q4, malowanie, G-K i sufity</li>
@@ -651,26 +646,50 @@
           </a>
         </div>
 
-        <!-- Service 4 (NAPRAWIONY LINK -> cat-serwis!) -->
+        <!-- Service 3: Podbudowy i infrastruktura sieci -->
         <div class="service-card">
           <div class="service-card-top">
-            <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <div class="service-icon"><i class="fa-solid fa-recycle"></i></div>
           </div>
           <div class="service-metric">
-            <span class="service-stat-num stat-number" data-target="200">200</span>
+            <span class="service-stat-num stat-number" data-target="30">30</span>
             <span class="service-stat-suffix">+</span>
           </div>
-          <h3 class="service-title">Serwis techniczny obiektów</h3>
+          <h3 class="service-title">Podbudowy i infrastruktura sieci</h3>
           <p class="service-desc">
-            Bieżące utrzymanie techniczne, usuwanie usterek i szybkie interwencje w obiektach komercyjnych i sieciach.
+            Prace ziemne, korytowanie i utwardzanie nawierzchni pod automaty recyklingowe i ciągi techniczne dla sieci.
           </p>
           <ul class="service-list">
-            <li>Ponad 200 zrealizowanych zleceń serwisu</li>
-            <li>Obsługa sieci handlowych, banków i FM</li>
-            <li>Pilne naprawy budowlano-montażowe</li>
-            <li>Mobilna brygada w całej Wielkopolsce</li>
+            <li>Ponad 30 punktów Dino i Biedronka</li>
+            <li>Chodniki techniczne Gaz-System S.A.</li>
+            <li>Podbudowy z kruszywa pod obciążenia</li>
+            <li>Kostka przemysłowa i krawężniki drogowe</li>
           </ul>
-          <a href="#portfolio" class="service-link" data-filter="serwis">
+          <a href="#portfolio" class="service-link" data-filter="brukarstwo">
+            <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 4: Elewacje, klinkier i renowacje -->
+        <div class="service-card">
+          <div class="service-card-top">
+            <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          </div>
+          <div class="service-metric">
+            <span class="service-stat-num stat-number" data-target="2000">2000</span>
+            <span class="service-stat-suffix">+ m²</span>
+          </div>
+          <h3 class="service-title">Elewacje, klinkier i renowacje</h3>
+          <p class="service-desc">
+            Montaż płytek elewacyjnych, murowanie klinkieru i ogrodzeń oraz renowacje fasad na obiektach deweloperskich i komercyjnych.
+          </p>
+          <ul class="service-list">
+            <li>Płytki elewacyjne dla deweloperów (m.in. Tefra Koncept)</li>
+            <li>Murowanie cegły klinkierowej i ogrodzeń</li>
+            <li>Usuwanie graffiti i powłoki ochronne</li>
+            <li>Hydrofobizacja i renowacja fasad</li>
+          </ul>
+          <a href="#portfolio" class="service-link" data-filter="klinkier">
             <span>Zobacz realizacje</span> <i class="fa-solid fa-arrow-right"></i>
           </a>
         </div>
@@ -679,81 +698,56 @@
       <div class="b2b-scope-note">
         <i class="fa-solid fa-briefcase"></i>
         <div>
-          <strong>Profil współpracy:</strong> Działamy głównie dla klientów biznesowych — deweloperów, sieci handlowych, banków i zarządców nieruchomości. Dla klientów indywidualnych przyjmujemy wyłącznie wybrane, <strong>kompleksowe zlecenia pod klucz</strong> (np. generalne remonty mieszkań lub pełne elewacje klinkierowe).
+          <strong>Profil współpracy:</strong> Specjalizujemy się w <strong>stałej obsłudze serwisowej (FM / zarządcy nieruchomości / sieci handlowe i bankowe)</strong> oraz pojedynczych zleceniach B2B. Dla klientów indywidualnych przyjmujemy wyłącznie wybrane, kompleksowe zlecenia pod klucz (np. generalne remonty mieszkań).
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ================= PORTFOLIO SECTION (WYRÓŻNIONE NA WIDOKU + 4 KATEGORIE 1:1) ================= -->
+  <!-- ================= PORTFOLIO SECTION (WYRÓŻNIONE + 4 KATEGORIE 1:1) ================= -->
   <section class="portfolio-section" id="portfolio">
     <div class="container">
       <div class="section-header-center">
         <div class="section-tag">PORTFOLIO REALIZACJI</div>
         <h2 class="section-heading">Przegląd naszych projektów</h2>
-        <p class="section-subtext">Wybrane kluczowe realizacje B2B oraz pełny podział prac według kategorii.</p>
+        <p class="section-subtext">Kluczowe realizacje serwisowe i B2B oraz pełny podział prac według kategorii.</p>
       </div>
 
       <!-- WYRÓŻNIONE REALIZACJE WIDOCZNE OD RAZU -->
       <div class="featured-portfolio-wrap">
         <div class="featured-label-row">
-          <div class="featured-label"><i class="fa-solid fa-star"></i> Wybrane realizacje B2B</div>
+          <div class="featured-label"><i class="fa-solid fa-star"></i> Wybrane realizacje serwisowe i B2B</div>
           <span class="featured-hint">Kliknij dowolną realizację, aby otworzyć pełną galerię zdjęć i zakres prac</span>
         </div>
 
         <div class="featured-grid">
-          <!-- Featured 1: Tefra Koncept (z nowymi zdjęciami 2026!) -->
+          <!-- Featured 1: Serwis techniczny obiektów i sieci (B2B) -->
           <article class="project-card">
             <div class="project-thumb">
-              <img src="images/demo/tefra-iglasta-26.jpg" alt="Tefra Koncept – elewacje z płytek klinkierowych 2026" class="project-img">
-              <div class="project-category-badge klinkier">Deweloperzy • Klinkier</div>
+              <img src="images/demo/safeproperty-wilkonskich.jpg" alt="Serwis techniczny obiektów i sieci B2B – Muraven" class="project-img">
+              <div class="project-category-badge ogrodzenia">Serwis Techniczny • FM</div>
               <div class="project-overlay">
-                <button class="btn-quick-view" data-project-id="p-tefra-all"><i class="fa-solid fa-eye"></i> Zobacz galerię (6 zdjęć)</button>
+                <button class="btn-quick-view" data-project-id="p-serwis-b2b"><i class="fa-solid fa-eye"></i> Zobacz galerię (4 zdjęcia)</button>
               </div>
             </div>
             <div class="project-body">
               <div class="project-meta">
-                <span><i class="fa-solid fa-building"></i> Tefra Koncept</span>
-                <span><i class="fa-solid fa-layer-group"></i> Cykl inwestycji 2025–2026</span>
+                <span><i class="fa-solid fa-screwdriver-wrench"></i> 200+ zgłoszeń</span>
+                <span><i class="fa-solid fa-location-dot"></i> Wielkopolska</span>
               </div>
-              <h3 class="project-title">Tefra Koncept: Elewacje klinkierowe i ogrodzenia na osiedlach domów</h3>
+              <h3 class="project-title">Serwis techniczny obiektów i sieci (B2B)</h3>
               <p class="project-snippet">
-                Stała współpraca deweloperska: montaż płytek elewacyjnych, obróbki narożników, glifów i murowanie murków klinkierowych na kolejnych etapach (m.in. T1–T6, ul. Iglasta).
+                Bieżące naprawy, wymiany drzwi, demontaże w galeriach i prace odtworzeniowe m.in. dla Safe Property, banków oraz sieci SMYK — z dokumentacją foto i odbiorem protokołem.
               </p>
               <div class="project-tags">
-                <span class="tag">Płytka elewacyjna</span>
-                <span class="tag">Kontrakt B2B</span>
-                <span class="tag">Tefra Koncept</span>
+                <span class="tag">Facility Management</span>
+                <span class="tag">Reakcja 24–48h</span>
+                <span class="tag">Raport foto</span>
               </div>
             </div>
           </article>
 
-          <!-- Featured 2: Dino Polska -->
-          <article class="project-card">
-            <div class="project-thumb">
-              <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – podbudowy pod recyklomaty" class="project-img">
-              <div class="project-category-badge brukarstwo">Sieci Handlowe • Brukarstwo</div>
-              <div class="project-overlay">
-                <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz galerię (5 zdjęć)</button>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span><i class="fa-solid fa-shop"></i> Dino Polska</span>
-                <span><i class="fa-solid fa-recycle"></i> 30+ lokalizacji</span>
-              </div>
-              <h3 class="project-title">Dino Polska: Podbudowy i kostka pod recyklomaty</h3>
-              <p class="project-snippet">
-                Korytowanie, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach w całej Wielkopolsce — także w trybie wieczornym i nocnym.
-              </p>
-              <div class="project-tags">
-                <span class="tag">Podbudowa pod obciążenia</span>
-                <span class="tag">Realizacja pod klucz</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- Featured 3: Erste Bank -->
+          <!-- Featured 2: Erste Bank -->
           <article class="project-card">
             <div class="project-thumb">
               <img src="images/portfolio/erste-bank-2.jpg" alt="Erste Bank – rebranding 15 placówek" class="project-img">
@@ -777,19 +771,375 @@
               </div>
             </div>
           </article>
+
+          <!-- Featured 3: Dino Polska -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – 30+ podbudów pod recyklomaty" class="project-img">
+              <div class="project-category-badge brukarstwo">Sieci Handlowe • Brukarstwo</div>
+              <div class="project-overlay">
+                <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz galerię (5 zdjęć)</button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span><i class="fa-solid fa-shop"></i> Dino Polska</span>
+                <span><i class="fa-solid fa-recycle"></i> 30+ lokalizacji</span>
+              </div>
+              <h3 class="project-title">Dino Polska: 30+ podbudów pod recyklomaty</h3>
+              <p class="project-snippet">
+                Korytowanie, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach w całej Wielkopolsce — także w trybie wieczornym i nocnym.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Podbudowa pod obciążenia</span>
+                <span class="tag">Realizacja pod klucz</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
 
-      <!-- 4 UPORZĄDKOWANE KATEGORIE 1:1 Z KARTAMI USŁUG -->
+      <!-- 4 UPORZĄDKOWANE KATEGORIE 1:1 Z KARTAMI USŁUG (SERWIS NA 1. MIEJSCU) -->
       <div class="portfolio-categories-container">
 
-        <!-- KATEGORIA 1: ELEWACJE, KLINKIER I OGRODZENIA -->
+        <!-- KATEGORIA 1: SERWIS TECHNICZNY I OBSŁUGA OBIEKTÓW (B2B) -->
+        <div class="category-block" id="cat-serwis">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="serwis">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Serwis Techniczny i Obsługa Obiektów (B2B) <span class="cat-count-pill">3 realizacje + 200+ zleceń</span></h3>
+                <p class="cat-description">Utrzymanie techniczne obiektów komercyjnych, wymiany stolarki, demontaże wysp w galeriach i szybkie naprawy</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/safeproperty-wilkonskich.jpg" alt="Safe Property – prace serwisowe i wykończeniowe Wilkońskich 7" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Zarządzanie Nieruchomościami</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-safeproperty"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building"></i> Safe Property</span>
+                      <span><i class="fa-solid fa-location-dot"></i> Poznań, ul. Wilkońskich</span>
+                    </div>
+                    <h3 class="project-title">Safe Property: Prace serwisowo-wykończeniowe w częściach wspólnych</h3>
+                    <p class="project-snippet">Precyzyjne prace wykończeniowe i naprawcze w strefie komunikacji i wind na obiekcie zarządzanym przez Safe Property.</p>
+                    <div class="project-tags">
+                      <span class="tag">Safe Property</span>
+                      <span class="tag">Facility Management</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/pko-drzwi.jpg" alt="PKO – wymiana drzwi i obróbki w placówce bankowej" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Serwis Bankowy</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-pko"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building-columns"></i> Oddział bankowy (Poznań)</span>
+                      <span><i class="fa-solid fa-door-closed"></i> Stolarka i obróbki</span>
+                    </div>
+                    <h3 class="project-title">Oddział bankowy: Wymiana stolarki drzwiowej z obróbką</h3>
+                    <p class="project-snippet">Demontaż, montaż nowych skrzydeł i ościeżnic wraz z czystym dopasowaniem cokołów i posadzki w czynnym oddziale.</p>
+                    <div class="project-tags">
+                      <span class="tag">Wymiana stolarki</span>
+                      <span class="tag">Prace bezpyłowe</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/erste-avenida.jpg" alt="Erste Bank – Galeria Avenida demontaż wyspy" class="project-img" loading="lazy">
+                    <div class="project-category-badge ogrodzenia">Galerie Handlowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-erste-avenida"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-store"></i> Galeria Avenida (Poznań)</span>
+                      <span><i class="fa-solid fa-moon"></i> Prace nocne</span>
+                    </div>
+                    <h3 class="project-title">Erste Bank (Avenida): Demontaż wyspy i oddanie powierzchni</h3>
+                    <p class="project-snippet">Sprawny demontaż zabudowy wyspy sprzedażowej w galerii handlowej i doprowadzenie posadzki do odbioru przez zarządcę centrum.</p>
+                    <div class="project-tags">
+                      <span class="tag">Odbiór galerii</span>
+                      <span class="tag">Prace nocne</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+
+              <div class="service-summary-box">
+                <i class="fa-solid fa-clipboard-check"></i>
+                <div>
+                  <h4>Ponad 200 zrealizowanych zgłoszeń serwisowych dla sieci i zarządców</h4>
+                  <p>
+                    Realizujemy bieżące naprawy budowlano-montażowe (regulacje i naprawy drzwi, malowania naprawcze, uszczelnienia i silikony, demontaże reklam i naklejek witrynowych, naprawy płytek i podłoży) m.in. dla obiektów <strong>SMYK, BNP Paribas, Dr.Max, Max Burgers, CityFit, BookingHost oraz Gaz-System</strong>. Szybka wycena, dokumentacja zdjęciowa przed/po do protokołu oraz faktura VAT.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 2: REBRANDINGI I LOKALE KOMERCYJNE -->
+        <div class="category-block" id="cat-wnetrza">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="wnetrza">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-paint-roller"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Rebrandingi i Lokale Komercyjne <span class="cat-count-pill">4 realizacje</span></h3>
+                <p class="cat-description">Rebrandingi banków i lokali handlowych w trybie nocnym, gładzie Q4 oraz wybrane kompleksowe remonty mieszkań pod klucz</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/erste-bank-2.jpg" alt="Erste Bank – prace wykończeniowe w 15 oddziałach" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-erste"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (4 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-building-columns"></i> Erste Bank</span>
+                      <span><i class="fa-solid fa-briefcase"></i> 15 placówek</span>
+                    </div>
+                    <h3 class="project-title">Erste Bank: Prace malarsko-wykończeniowe w 15 oddziałach</h3>
+                    <p class="project-snippet">Kompleksowy lifting oddziałów: szpachlowanie Q4, malowanie w brandingu korporacyjnym, sufity kasetonowe i zabudowy G-K.</p>
+                    <div class="project-tags">
+                      <span class="tag">Erste Bank</span>
+                      <span class="tag">Tryb nocny</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/deichmann-malowanie.jpg" alt="Deichmann – malowanie i wykończenie salonu" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-deichmann"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Salon Deichmann</span>
+                      <span><i class="fa-solid fa-paint-roller"></i> Malowanie retail</span>
+                    </div>
+                    <h3 class="project-title">Deichmann: Malowanie i prace wykończeniowe salonu</h3>
+                    <p class="project-snippet">Szpachlowanie, gładzie i malowanie farbami o podwyższonej odporności na szorowanie w strefie handlowej.</p>
+                    <div class="project-tags">
+                      <span class="tag">Deichmann</span>
+                      <span class="tag">Obiekty handlowe</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/smyk-leszno.jpg" alt="SMYK – prace malarskie i odświeżenie lokali w Lesznie i na Franowie" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Nowa realizacja 2026</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-smyk"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (2 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Sieć SMYK</span>
+                      <span><i class="fa-solid fa-location-dot"></i> Leszno / Poznań Franowo</span>
+                    </div>
+                    <h3 class="project-title">SMYK: Prace malarskie i odświeżenie lokali oraz zaplecza</h3>
+                    <p class="project-snippet">Odnowienie stref sprzedaży, przymierzalni i zaplecza pracowniczego w czynnych salonach sieci SMYK poza godzinami otwarcia.</p>
+                    <div class="project-tags">
+                      <span class="tag">SMYK</span>
+                      <span class="tag">Prace po godzinach</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/remont-mieszkania-1.jpg" alt="Generalny remont mieszkania pod klucz" class="project-img" loading="lazy">
+                    <div class="project-category-badge wnetrza">Wybrane pod klucz</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-remont-klucz"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (3 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-door-open"></i> Mieszkanie pod klucz</span>
+                      <span><i class="fa-solid fa-bath"></i> Kompleksowa realizacja</span>
+                    </div>
+                    <h3 class="project-title">Generalny remont mieszkania „pod klucz”</h3>
+                    <p class="project-snippet">Kompleksowa modernizacja lokalu od instalacji i zabudów G-K po łazienkę, kuchnię i posadzki — jeden wykonawca od A do Z.</p>
+                    <div class="project-tags">
+                      <span class="tag">Pod klucz</span>
+                      <span class="tag">Inwestor prywatny / najem</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 3: PODBUDOWY I INFRASTRUKTURA SIECI -->
+        <div class="category-block" id="cat-brukarstwo">
+          <button class="category-trigger" type="button" aria-expanded="false" data-category="brukarstwo">
+            <div class="cat-left">
+              <div class="cat-icon"><i class="fa-solid fa-road"></i></div>
+              <div class="cat-text">
+                <h3 class="cat-title">Podbudowy i Infrastruktura Sieci <span class="cat-count-pill">4 realizacje</span></h3>
+                <p class="cat-description">Podbudowy pod recyklomaty dla sieci marketów, chodniki techniczne, place i utwardzenia nawierzchni</p>
+              </div>
+            </div>
+            <div class="cat-right">
+              <span class="cat-btn-label">
+                <span class="btn-text">Rozwiń realizacje</span>
+                <i class="fa-solid fa-chevron-down cat-chevron"></i>
+              </span>
+            </div>
+          </button>
+          <div class="category-drawer">
+            <div class="category-drawer-inner">
+              <div class="projects-grid">
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – podbudowa pod recyklomat" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz opis (5 zdjęć)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Punkty Dino (Wielkopolska)</span>
+                      <span><i class="fa-solid fa-recycle"></i> 30+ realizacji</span>
+                    </div>
+                    <h3 class="project-title">Dino Polska: Podbudowy pod recyklomaty i automaty</h3>
+                    <p class="project-snippet">Roboty ziemne, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach Dino.</p>
+                    <div class="project-tags">
+                      <span class="tag">Dino Polska</span>
+                      <span class="tag">Kostka przemysłowa</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/portfolio/biedronka-recyklomat.jpg" alt="Biedronka – podbudowa pod recyklomat" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-biedronka"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-shop"></i> Market Biedronka</span>
+                      <span><i class="fa-solid fa-recycle"></i> Punkt recyklingu</span>
+                    </div>
+                    <h3 class="project-title">Biedronka: Utwardzona podbudowa pod recyklomat</h3>
+                    <p class="project-snippet">Korytowanie, zagęszczona podbudowa i kostka z odpowiednimi spadkami odwadniającymi przy elewacji marketu.</p>
+                    <div class="project-tags">
+                      <span class="tag">Biedronka</span>
+                      <span class="tag">Podbudowa</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <span class="ba-badge">Przed / Po</span>
+                    <img src="images/portfolio/gaz-system-kontener-gotowy.jpg" alt="Gaz-System S.A. – chodnik techniczny" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Infrastruktura Strategiczna</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-gaz-system"><i class="fa-solid fa-eye"></i> Zobacz Przed / Po (2 zdjęcia)</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-industry"></i> Gaz-System S.A.</span>
+                      <span><i class="fa-solid fa-person-walking"></i> Ciągi techniczne</span>
+                    </div>
+                    <h3 class="project-title">Gaz-System S.A.: Ciągi piesze i chodniki techniczne</h3>
+                    <p class="project-snippet">Demontaż starej nawierzchni, podbudowa oraz dojście techniczne z przemysłowej kostki Behaton w reżimie BHP obiektu.</p>
+                    <div class="project-tags">
+                      <span class="tag">Przed / Po</span>
+                      <span class="tag">Gaz-System</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="project-card">
+                  <div class="project-thumb">
+                    <img src="images/demo/odolanow-kostka.jpg" alt="Odolanów – kompleksowa kostka brukowa i opaska" class="project-img" loading="lazy">
+                    <div class="project-category-badge brukarstwo">Nowa realizacja 2026</div>
+                    <div class="project-overlay">
+                      <button class="btn-quick-view" data-project-id="p-odolanow"><i class="fa-solid fa-eye"></i> Zobacz opis i galerię</button>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-meta">
+                      <span><i class="fa-solid fa-location-dot"></i> Odolanów / Wielkopolska</span>
+                      <span><i class="fa-solid fa-road"></i> Nawierzchnia kompleksowa</span>
+                    </div>
+                    <h3 class="project-title">Odolanów: Kompleksowe utwardzenie, schody i opaski</h3>
+                    <p class="project-snippet">Korytowanie, niwelacja terenu, podbudowa pod ruch kołowy oraz układanie kostki grafitowej ze schodami i opaską wokół budynku.</p>
+                    <div class="project-tags">
+                      <span class="tag">Kostka grafitowa</span>
+                      <span class="tag">Kompleksowo</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORIA 4: ELEWACJE, KLINKIER I RENOWACJE FASAD -->
         <div class="category-block" id="cat-klinkier">
           <button class="category-trigger" type="button" aria-expanded="false" data-category="klinkier">
             <div class="cat-left">
               <div class="cat-icon"><i class="fa-solid fa-cubes"></i></div>
               <div class="cat-text">
-                <h3 class="cat-title">Elewacje, Klinkier i Ogrodzenia <span class="cat-count-pill">7 realizacji</span></h3>
+                <h3 class="cat-title">Elewacje, Klinkier i Renowacje Fasad <span class="cat-count-pill">7 realizacji</span></h3>
                 <p class="cat-description">Płytki elewacyjne dla deweloperów, fasady ceglane, mury klinkierowe oraz renowacje i usuwanie graffiti</p>
               </div>
             </div>
@@ -964,337 +1314,6 @@
           </div>
         </div>
 
-        <!-- KATEGORIA 2: BRUKARSTWO I PODBUDOWY B2B -->
-        <div class="category-block" id="cat-brukarstwo">
-          <button class="category-trigger" type="button" aria-expanded="false" data-category="brukarstwo">
-            <div class="cat-left">
-              <div class="cat-icon"><i class="fa-solid fa-road"></i></div>
-              <div class="cat-text">
-                <h3 class="cat-title">Brukarstwo i Podbudowy B2B <span class="cat-count-pill">4 realizacje</span></h3>
-                <p class="cat-description">Podbudowy pod recyklomaty dla sieci marketów, chodniki techniczne, place i utwardzenia nawierzchni</p>
-              </div>
-            </div>
-            <div class="cat-right">
-              <span class="cat-btn-label">
-                <span class="btn-text">Rozwiń realizacje</span>
-                <i class="fa-solid fa-chevron-down cat-chevron"></i>
-              </span>
-            </div>
-          </button>
-          <div class="category-drawer">
-            <div class="category-drawer-inner">
-              <div class="projects-grid">
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/portfolio/dino-recyklomat-dzien.jpg" alt="Dino Polska – podbudowa pod recyklomat" class="project-img" loading="lazy">
-                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz opis (5 zdjęć)</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-location-dot"></i> Punkty Dino (Wielkopolska)</span>
-                      <span><i class="fa-solid fa-recycle"></i> 30+ realizacji</span>
-                    </div>
-                    <h3 class="project-title">Dino Polska: Podbudowy pod recyklomaty i automaty</h3>
-                    <p class="project-snippet">Roboty ziemne, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach Dino.</p>
-                    <div class="project-tags">
-                      <span class="tag">Dino Polska</span>
-                      <span class="tag">Kostka przemysłowa</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/portfolio/biedronka-recyklomat.jpg" alt="Biedronka – podbudowa pod recyklomat" class="project-img" loading="lazy">
-                    <div class="project-category-badge brukarstwo">Brukarstwo Przemysłowe</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-biedronka"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-shop"></i> Market Biedronka</span>
-                      <span><i class="fa-solid fa-recycle"></i> Punkt recyklingu</span>
-                    </div>
-                    <h3 class="project-title">Biedronka: Utwardzona podbudowa pod recyklomat</h3>
-                    <p class="project-snippet">Korytowanie, zagęszczona podbudowa i kostka z odpowiednimi spadkami odwadniającymi przy elewacji marketu.</p>
-                    <div class="project-tags">
-                      <span class="tag">Biedronka</span>
-                      <span class="tag">Podbudowa</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <span class="ba-badge">Przed / Po</span>
-                    <img src="images/portfolio/gaz-system-kontener-gotowy.jpg" alt="Gaz-System S.A. – chodnik techniczny" class="project-img" loading="lazy">
-                    <div class="project-category-badge brukarstwo">Infrastruktura Strategiczna</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-gaz-system"><i class="fa-solid fa-eye"></i> Zobacz Przed / Po (2 zdjęcia)</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-industry"></i> Gaz-System S.A.</span>
-                      <span><i class="fa-solid fa-person-walking"></i> Ciągi techniczne</span>
-                    </div>
-                    <h3 class="project-title">Gaz-System S.A.: Ciągi piesze i chodniki techniczne</h3>
-                    <p class="project-snippet">Demontaż starej nawierzchni, podbudowa oraz dojście techniczne z przemysłowej kostki Behaton w reżimie BHP obiektu.</p>
-                    <div class="project-tags">
-                      <span class="tag">Przed / Po</span>
-                      <span class="tag">Gaz-System</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/demo/odolanow-kostka.jpg" alt="Odolanów – kompleksowa kostka brukowa i opaska" class="project-img" loading="lazy">
-                    <div class="project-category-badge brukarstwo">Nowa realizacja 2026</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-odolanow"><i class="fa-solid fa-eye"></i> Zobacz opis i galerię</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-location-dot"></i> Odolanów / Wielkopolska</span>
-                      <span><i class="fa-solid fa-road"></i> Nawierzchnia kompleksowa</span>
-                    </div>
-                    <h3 class="project-title">Odolanów: Kompleksowe utwardzenie, schody i opaski</h3>
-                    <p class="project-snippet">Korytowanie, niwelacja terenu, podbudowa pod ruch kołowy oraz układanie kostki grafitowej ze schodami i opaską wokół budynku.</p>
-                    <div class="project-tags">
-                      <span class="tag">Kostka grafitowa</span>
-                      <span class="tag">Kompleksowo</span>
-                    </div>
-                  </div>
-                </article>
-
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- KATEGORIA 3: LOKALE KOMERCYJNE I WNĘTRZA -->
-        <div class="category-block" id="cat-wnetrza">
-          <button class="category-trigger" type="button" aria-expanded="false" data-category="wnetrza">
-            <div class="cat-left">
-              <div class="cat-icon"><i class="fa-solid fa-paint-roller"></i></div>
-              <div class="cat-text">
-                <h3 class="cat-title">Lokale Komercyjne i Wnętrza <span class="cat-count-pill">4 realizacje</span></h3>
-                <p class="cat-description">Rebrandingi banków i lokali handlowych w trybie nocnym, gładzie Q4 oraz wybrane kompleksowe remonty mieszkań pod klucz</p>
-              </div>
-            </div>
-            <div class="cat-right">
-              <span class="cat-btn-label">
-                <span class="btn-text">Rozwiń realizacje</span>
-                <i class="fa-solid fa-chevron-down cat-chevron"></i>
-              </span>
-            </div>
-          </button>
-          <div class="category-drawer">
-            <div class="category-drawer-inner">
-              <div class="projects-grid">
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/portfolio/erste-bank-2.jpg" alt="Erste Bank – prace wykończeniowe w 15 oddziałach" class="project-img" loading="lazy">
-                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-erste"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (4 zdjęcia)</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-building-columns"></i> Erste Bank</span>
-                      <span><i class="fa-solid fa-briefcase"></i> 15 placówek</span>
-                    </div>
-                    <h3 class="project-title">Erste Bank: Prace malarsko-wykończeniowe w 15 oddziałach</h3>
-                    <p class="project-snippet">Kompleksowy lifting oddziałów: szpachlowanie Q4, malowanie w brandingu korporacyjnym, sufity kasetonowe i zabudowy G-K.</p>
-                    <div class="project-tags">
-                      <span class="tag">Erste Bank</span>
-                      <span class="tag">Tryb nocny</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/portfolio/deichmann-malowanie.jpg" alt="Deichmann – malowanie i wykończenie salonu" class="project-img" loading="lazy">
-                    <div class="project-category-badge wnetrza">Wnętrza Komercyjne</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-deichmann"><i class="fa-solid fa-eye"></i> Zobacz opis</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-shop"></i> Salon Deichmann</span>
-                      <span><i class="fa-solid fa-paint-roller"></i> Malowanie retail</span>
-                    </div>
-                    <h3 class="project-title">Deichmann: Malowanie i prace wykończeniowe salonu</h3>
-                    <p class="project-snippet">Szpachlowanie, gładzie i malowanie farbami o podwyższonej odporności na szorowanie w strefie handlowej.</p>
-                    <div class="project-tags">
-                      <span class="tag">Deichmann</span>
-                      <span class="tag">Obiekty handlowe</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/demo/smyk-leszno.jpg" alt="SMYK – prace malarskie i odświeżenie lokali w Lesznie i na Franowie" class="project-img" loading="lazy">
-                    <div class="project-category-badge wnetrza">Nowa realizacja 2026</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-smyk"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (2 zdjęcia)</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-shop"></i> Sieć SMYK</span>
-                      <span><i class="fa-solid fa-location-dot"></i> Leszno / Poznań Franowo</span>
-                    </div>
-                    <h3 class="project-title">SMYK: Prace malarskie i odświeżenie lokali oraz zaplecza</h3>
-                    <p class="project-snippet">Odnowienie stref sprzedaży, przymierzalni i zaplecza pracowniczego w czynnych salonach sieci SMYK poza godzinami otwarcia.</p>
-                    <div class="project-tags">
-                      <span class="tag">SMYK</span>
-                      <span class="tag">Prace po godzinach</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/portfolio/remont-mieszkania-1.jpg" alt="Generalny remont mieszkania pod klucz" class="project-img" loading="lazy">
-                    <div class="project-category-badge wnetrza">Wybrane pod klucz</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-remont-klucz"><i class="fa-solid fa-eye"></i> Zobacz zdjęcia (3 zdjęcia)</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-door-open"></i> Mieszkanie pod klucz</span>
-                      <span><i class="fa-solid fa-bath"></i> Kompleksowa realizacja</span>
-                    </div>
-                    <h3 class="project-title">Generalny remont mieszkania „pod klucz”</h3>
-                    <p class="project-snippet">Kompleksowa modernizacja lokalu od instalacji i zabudów G-K po łazienkę, kuchnię i posadzki — jeden wykonawca od A do Z.</p>
-                    <div class="project-tags">
-                      <span class="tag">Pod klucz</span>
-                      <span class="tag">Inwestor prywatny / najem</span>
-                    </div>
-                  </div>
-                </article>
-
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- KATEGORIA 4 (NOWA 1:1!): SERWIS TECHNICZNY I OBSŁUGA SIECI B2B -->
-        <div class="category-block" id="cat-serwis">
-          <button class="category-trigger" type="button" aria-expanded="false" data-category="serwis">
-            <div class="cat-left">
-              <div class="cat-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-              <div class="cat-text">
-                <h3 class="cat-title">Serwis Techniczny i Obsługa Sieci (B2B) <span class="cat-count-pill">3 realizacje + 200+ zleceń</span></h3>
-                <p class="cat-description">Utrzymanie techniczne obiektów komercyjnych, wymiany stolarki, demontaże wysp w galeriach i szybkie naprawy</p>
-              </div>
-            </div>
-            <div class="cat-right">
-              <span class="cat-btn-label">
-                <span class="btn-text">Rozwiń realizacje</span>
-                <i class="fa-solid fa-chevron-down cat-chevron"></i>
-              </span>
-            </div>
-          </button>
-          <div class="category-drawer">
-            <div class="category-drawer-inner">
-              <div class="projects-grid">
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/demo/safeproperty-wilkonskich.jpg" alt="Safe Property – prace serwisowe i wykończeniowe Wilkońskich 7" class="project-img" loading="lazy">
-                    <div class="project-category-badge ogrodzenia">Zarządzanie Nieruchomościami</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-safeproperty"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-building"></i> Safe Property</span>
-                      <span><i class="fa-solid fa-location-dot"></i> Poznań, ul. Wilkońskich</span>
-                    </div>
-                    <h3 class="project-title">Safe Property: Prace serwisowo-wykończeniowe w częściach wspólnych</h3>
-                    <p class="project-snippet">Precyzyjne prace wykończeniowe i naprawcze w strefie komunikacji i wind na obiekcie zarządzanym przez Safe Property.</p>
-                    <div class="project-tags">
-                      <span class="tag">Safe Property</span>
-                      <span class="tag">Facility Management</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/demo/pko-drzwi.jpg" alt="PKO – wymiana drzwi i obróbki w placówce bankowej" class="project-img" loading="lazy">
-                    <div class="project-category-badge ogrodzenia">Serwis Bankowy</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-pko"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-building-columns"></i> Oddział bankowy (Poznań)</span>
-                      <span><i class="fa-solid fa-door-closed"></i> Stolarka i obróbki</span>
-                    </div>
-                    <h3 class="project-title">Oddział bankowy: Wymiana stolarki drzwiowej z obróbką</h3>
-                    <p class="project-snippet">Demontaż, montaż nowych skrzydeł i ościeżnic wraz z czystym dopasowaniem cokołów i posadzki w czynnym oddziale.</p>
-                    <div class="project-tags">
-                      <span class="tag">Wymiana stolarki</span>
-                      <span class="tag">Prace bezpyłowe</span>
-                    </div>
-                  </div>
-                </article>
-
-                <article class="project-card">
-                  <div class="project-thumb">
-                    <img src="images/demo/erste-avenida.jpg" alt="Erste Bank – Galeria Avenida demontaż wyspy" class="project-img" loading="lazy">
-                    <div class="project-category-badge ogrodzenia">Galerie Handlowe</div>
-                    <div class="project-overlay">
-                      <button class="btn-quick-view" data-project-id="p-erste-avenida"><i class="fa-solid fa-eye"></i> Zobacz zdjęcie i opis</button>
-                    </div>
-                  </div>
-                  <div class="project-body">
-                    <div class="project-meta">
-                      <span><i class="fa-solid fa-store"></i> Galeria Avenida (Poznań)</span>
-                      <span><i class="fa-solid fa-moon"></i> Prace nocne</span>
-                    </div>
-                    <h3 class="project-title">Erste Bank (Avenida): Demontaż wyspy i oddanie powierzchni</h3>
-                    <p class="project-snippet">Sprawny demontaż zabudowy wyspy sprzedażowej w galerii handlowej i doprowadzenie posadzki do odbioru przez zarządcę centrum.</p>
-                    <div class="project-tags">
-                      <span class="tag">Odbiór galerii</span>
-                      <span class="tag">Prace nocne</span>
-                    </div>
-                  </div>
-                </article>
-
-              </div>
-
-              <div class="service-summary-box">
-                <i class="fa-solid fa-clipboard-check"></i>
-                <div>
-                  <h4>Ponad 200 zrealizowanych zgłoszeń serwisowych dla sieci i zarządców</h4>
-                  <p>
-                    Realizujemy bieżące naprawy budowlano-montażowe (regulacje i naprawy drzwi, malowania naprawcze, uszczelnienia, demontaże reklam i naklejek witrynowych, naprawy płytek i podłoży) m.in. dla obiektów <strong>SMYK, BNP Paribas, Dr.Max, Max Burgers, CityFit, BookingHost oraz Gaz-System</strong>. Szybka wycena, dokumentacja zdjęciowa przed/po do protokołu oraz faktura VAT.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
@@ -1304,33 +1323,33 @@
     <div class="container">
       <div class="section-header-center">
         <div class="section-tag">JAK WSPÓŁPRACUJEMY</div>
-        <h2 class="section-heading">Przejrzysty proces od zapytania do odbioru</h2>
-        <p class="section-subtext">Uporządkowany model współpracy dostosowany do wymogów deweloperów, sieci handlowych i działów technicznych.</p>
+        <h2 class="section-heading">Jak obsługujemy zgłoszenia i zlecenia B2B</h2>
+        <p class="section-subtext">Uporządkowany proces serwisowy dostosowany do wymogów sieci handlowych, banków, zarządców nieruchomości i działów technicznych.</p>
       </div>
 
       <div class="process-steps">
         <div class="step-card">
           <div class="step-number">01</div>
-          <h4>Zapytanie lub przedmiar</h4>
-          <p>Przesyłasz krótki opis, zdjęcia lub przedmiar na maila albo przez formularz. Wstępnie potwierdzamy termin i zakres.</p>
+          <h4>Zgłoszenie usterki lub zakresu</h4>
+          <p>Przesyłasz krótki opis, lokalizację i zdjęcia (lub przedmiar) przez formularz albo na maila. Potwierdzamy przyjęcie i termin reakcji.</p>
         </div>
 
         <div class="step-card">
           <div class="step-number">02</div>
-          <h4>Wizja lokalna i wycena</h4>
-          <p>Oglądamy obiekt w Wielkopolsce i przesyłamy konkretną kalkulację (zwykle w 24–48h) wraz z jasnym harmonogramem.</p>
+          <h4>Szybka wycena / ryczałt</h4>
+          <p>Przygotowujemy konkretną kalkulację ryczałtową lub wycenę po krótkiej wizji lokalnej w Wielkopolsce — bez ukrytych kosztów.</p>
         </div>
 
         <div class="step-card">
           <div class="step-number">03</div>
           <h4>Realizacja bez przestojów</h4>
-          <p>Wchodzimy na obiekt w ustalonym oknie (również nocą lub w weekendy), zachowując porządek i standardy BHP.</p>
+          <p>Wchodzimy na obiekt w ustalonym oknie (również nocą lub w weekendy), zachowując czystość, dyskrecję i standardy BHP.</p>
         </div>
 
         <div class="step-card">
           <div class="step-number">04</div>
-          <h4>Odbiór, FV i gwarancja</h4>
-          <p>Przekazujemy gotowy zakres protokołem odbioru (z dokumentacją foto), wystawiamy fakturę VAT i udzielamy pisemnej gwarancji.</p>
+          <h4>Raport foto, protokół i FV</h4>
+          <p>Po zakończeniu wysyłamy dokumentację zdjęciową przed/po, protokół odbioru, fakturę VAT i udzielamy pisemnej gwarancji.</p>
         </div>
       </div>
     </div>
@@ -1341,9 +1360,9 @@
     <div class="container contact-grid">
       <div class="contact-info-panel">
         <div class="section-tag">SKONTAKTUJ SIĘ</div>
-        <h2 class="section-heading">Porozmawiajmy o Twojej inwestycji</h2>
+        <h2 class="section-heading">Zgłoś zlecenie lub porozmawiajmy o stałej obsłudze</h2>
         <p class="lead-text">
-          Szukasz rzetelnego podwykonawcy na elewację, podbudowy pod recyklomaty, rebranding lokalu lub stały serwis techniczny? Zadzwoń bezpośrednio lub wyślij zapytanie.
+          Potrzebujesz mobilnej ekipy do serwisu technicznego, pilnych napraw w lokalach, rebrandingu placówki lub prac budowlanych B2B? Zadzwoń bezpośrednio albo wyślij zgłoszenie.
         </p>
 
         <div class="contact-details-list">
@@ -1358,7 +1377,7 @@
           <div class="contact-row">
             <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
             <div>
-              <span class="c-label">Napisz e-mail (zapytania / przedmiary)</span>
+              <span class="c-label">Napisz e-mail (zgłoszenia / przedmiary)</span>
               <a href="mailto:kontakt@muraven.pl" class="c-val">kontakt@muraven.pl</a>
             </div>
           </div>
@@ -1407,8 +1426,8 @@
       <!-- Main Contact Form -->
       <div class="contact-form-panel">
         <div class="form-wrapper-card">
-          <h3>Zapytanie ofertowe / wycena</h3>
-          <p class="form-sub">Opisz krótko zakres prac — wrócimy z odpowiedzią i wstępną wyceną w ciągu 24h.</p>
+          <h3>Zgłoszenie serwisowe / zapytanie B2B</h3>
+          <p class="form-sub">Opisz krótko usterkę lub zakres prac — wrócimy z odpowiedzią i wstępną wyceną w ciągu 24h.</p>
 
           <form id="demo-contact-form" class="main-form">
             <div class="form-row-2">
@@ -1432,10 +1451,11 @@
                 <div class="select-wrapper">
                   <select id="contact-service" name="service" required>
                     <option value="" disabled selected hidden>Wybierz kategorię...</option>
-                    <option value="klinkier">Elewacje klinkierowe i płytki</option>
-                    <option value="brukarstwo">Podbudowy pod recyklomaty / Brukarstwo B2B</option>
+                    <option value="serwis">Serwis techniczny obiektu / Pilna naprawa B2B</option>
+                    <option value="stala-obsluga">Stała obsługa sieci / Facility Management</option>
                     <option value="rebranding">Rebranding / Remont lokalu komercyjnego</option>
-                    <option value="serwis">Serwis techniczny obiektu / Obsługa sieci</option>
+                    <option value="brukarstwo">Podbudowy pod recyklomaty / Brukarstwo B2B</option>
+                    <option value="klinkier">Elewacje klinkierowe i renowacje fasad</option>
                     <option value="remont-klucz">Kompleksowy remont mieszkania pod klucz</option>
                     <option value="inne">Inne prace specjalistyczne</option>
                   </select>
@@ -1492,18 +1512,18 @@
             </div>
 
             <div class="form-group">
-              <label for="contact-location">Lokalizacja inwestycji &amp; Orientacyjny metraż</label>
-              <input type="text" id="contact-location" name="location" placeholder="np. Poznań, ok. 250 m² płytki elewacyjnej">
+              <label for="contact-location">Lokalizacja obiektu &amp; Krótki opis zakresu</label>
+              <input type="text" id="contact-location" name="location" placeholder="np. Poznań (galeria / lokal), naprawa drzwi i malowanie ściany">
             </div>
 
             <div class="form-group">
-              <label for="contact-message">Opis projektu / Zakres prac *</label>
-              <textarea id="contact-message" name="message" rows="4" placeholder="Opisz krótko zakres prac, wymagania obiektu lub termin..." required></textarea>
+              <label for="contact-message">Opis usterki / Zakres prac *</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Opisz krótko problem, wymagania obiektu (np. prace nocne) lub termin..." required></textarea>
             </div>
 
             <div class="form-files-hint">
               <i class="fa-solid fa-paperclip"></i>
-              <span>Masz przedmiar, rzut lub zdjęcia? Wyślij je od razu na <a href="mailto:kontakt@muraven.pl">kontakt@muraven.pl</a> — przyspieszy to wycenę.</span>
+              <span>Masz zdjęcia usterki, zlecenie serwisowe lub przedmiar? Wyślij je od razu na <a href="mailto:kontakt@muraven.pl">kontakt@muraven.pl</a> — przyspieszy to wycenę.</span>
             </div>
 
             <div class="form-checkbox-group">
@@ -1530,8 +1550,8 @@
           <img src="images/logo-muraven-light.png" alt="Muraven" class="footer-logo-img">
         </div>
         <p class="footer-desc">
-          Elewacje klinkierowe • Prace budowlane B2B • Serwis obiektów.<br>
-          Sprawdzony podwykonawca dla deweloperów, sieci handlowych i biznesu.
+          Serwis techniczny obiektów • Obsługa sieci i banków • Prace budowlane B2B.<br>
+          Sprawdzony partner techniczny dla zarządców, sieci handlowych i biznesu.
         </p>
         <p class="footer-copy">&copy; 2026 Muraven • NIP: [do uzupełnienia] • Wszystkie prawa zastrzeżone.</p>
         <div class="footer-legal-links">
@@ -1621,6 +1641,26 @@
   <script>
     // Rozszerzenie bazy realizacji o nowe projekty 2026 z Panelu Muraven (wyłącznie dla DEMO)
     Object.assign(projectDetailsData, {
+      'p-serwis-b2b': {
+        title: 'Serwis techniczny obiektów i sieci (B2B)',
+        category: 'Serwis Techniczny • Facility Management',
+        location: 'Wielkopolska (obiekty handlowe, bankowe i wspólnoty)',
+        timeline: '200+ zrealizowanych zgłoszeń • Reakcja 24–48h',
+        images: [
+          'images/demo/safeproperty-wilkonskich.jpg',
+          'images/demo/pko-drzwi.jpg',
+          'images/demo/erste-avenida.jpg',
+          'images/demo/smyk-leszno.jpg'
+        ],
+        scope: [
+          'Bieżące naprawy budowlano-montażowe w czynnych lokalach handlowych i bankowych',
+          'Wymiany i regulacje stolarki drzwiowej, naprawy płytek, cokołów i uszczelnień',
+          'Nocne demontaże zabudów i wysp sprzedażowych w galeriach handlowych',
+          'Prace malarskie odtworzeniowe i odświeżenie zapleczy bez przestojów obiektu',
+          'Dokumentacja fotograficzna przed/po, protokół odbioru i faktura VAT'
+        ],
+        description: 'Kompleksowy serwis techniczny dla zarządców nieruchomości, banków i sieci handlowych (m.in. Safe Property, Erste Bank, PKO, SMYK, BNP Paribas, Dr.Max, Max Burgers, CityFit, BookingHost). Jedna mobilna ekipa reaguje sprawnie na terenie całej Wielkopolski.'
+      },
       'p-tefra-all': {
         title: 'Tefra Koncept: Kompleksowe elewacje klinkierowe i ogrodzenia (2025–2026)',
         category: 'Deweloperzy • Elewacje i Klinkier',
