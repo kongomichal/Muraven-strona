@@ -99,16 +99,41 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ==========================================================================
-     SCHEDULE TILES INTERACTION (KONCEPCJA 1)
+     SCHEDULE TILES INTERACTION (DYNAMIC 6 MONTHS)
      ========================================================================== */
   const termTiles = document.querySelectorAll('.term-tile');
   const termMonthsWrapper = document.getElementById('term-months-wrapper');
-  const monthPills = document.querySelectorAll('.month-pill');
+  const monthsPillGrid = document.getElementById('months-pill-grid');
   const hiddenTermInput = document.getElementById('contact-term');
 
   function updateTermValue(val) {
     if (hiddenTermInput) {
       hiddenTermInput.value = val;
+    }
+  }
+
+  // Dynamiczne generowanie 6 kolejnych miesięcy od bieżącej daty
+  if (monthsPillGrid) {
+    const monthNames = [
+      'Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec',
+      'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień'
+    ];
+    const now = new Date();
+    monthsPillGrid.innerHTML = '';
+    for (let i = 1; i <= 6; i++) {
+      const d = new Date(now.getFullYear(), now.getMonth() + i, 1);
+      const label = `${monthNames[d.getMonth()]} ${d.getFullYear()}`;
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'month-pill' + (i === 1 ? ' active' : '');
+      btn.setAttribute('data-month', label);
+      btn.textContent = label;
+      btn.addEventListener('click', () => {
+        monthsPillGrid.querySelectorAll('.month-pill').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        updateTermValue('Wskazany miesiąc: ' + label);
+      });
+      monthsPillGrid.appendChild(btn);
     }
   }
 
@@ -122,21 +147,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
       if (isMonthsToggle) {
         if (termMonthsWrapper) termMonthsWrapper.style.display = 'block';
-        const activeMonth = document.querySelector('.month-pill.active')?.getAttribute('data-month') || 'Maj 2026';
+        const activeMonth = monthsPillGrid?.querySelector('.month-pill.active')?.getAttribute('data-month') || '';
         updateTermValue('Wskazany miesiąc: ' + activeMonth);
       } else {
         if (termMonthsWrapper) termMonthsWrapper.style.display = 'none';
         updateTermValue(termVal);
       }
-    });
-  });
-
-  monthPills.forEach(pill => {
-    pill.addEventListener('click', () => {
-      monthPills.forEach(p => p.classList.remove('active'));
-      pill.classList.add('active');
-      const mVal = pill.getAttribute('data-month');
-      updateTermValue('Wskazany miesiąc: ' + mVal);
     });
   });
 
@@ -205,11 +221,16 @@ document.addEventListener('DOMContentLoaded', () => {
             mainForm.reset();
             if (serviceSelect) serviceSelect.classList.remove('has-value');
 
-            // Zresetuj kafelki terminu do domyślnego
+            // Zresetuj kafelki terminu i pigułki miesięcy do domyślnego
             termTiles.forEach((t, i) => {
               if (i === 0) t.classList.add('active');
               else t.classList.remove('active');
             });
+            if (monthsPillGrid) {
+              monthsPillGrid.querySelectorAll('.month-pill').forEach((p, i) => {
+                p.classList.toggle('active', i === 0);
+              });
+            }
             if (termMonthsWrapper) termMonthsWrapper.style.display = 'none';
             updateTermValue('Pilne / Od zaraz (1-2 tyg.)');
           }
@@ -247,6 +268,32 @@ document.addEventListener('DOMContentLoaded', () => {
       window.gtag('event', 'click_phone', { link_url: href });
     } else if (href.startsWith('mailto:')) {
       window.gtag('event', 'click_email', { link_url: href });
+    }
+  });
+
+  // Modal Polityki prywatności (RODO)
+  const privacyModal = document.getElementById('privacy-modal');
+  const openPrivacyModal = (e) => {
+    if (e) e.preventDefault();
+    if (!privacyModal) return;
+    privacyModal.classList.add('open');
+    privacyModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  };
+  const closePrivacyModal = () => {
+    if (!privacyModal) return;
+    privacyModal.classList.remove('open');
+    privacyModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  };
+
+  document.getElementById('open-privacy-modal')?.addEventListener('click', openPrivacyModal);
+  document.getElementById('open-privacy-inline')?.addEventListener('click', openPrivacyModal);
+  document.getElementById('privacy-close-btn')?.addEventListener('click', closePrivacyModal);
+  document.getElementById('privacy-backdrop')?.addEventListener('click', closePrivacyModal);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && privacyModal && privacyModal.classList.contains('open')) {
+      closePrivacyModal();
     }
   });
 

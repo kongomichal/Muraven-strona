@@ -13,11 +13,11 @@ const projectDetailsData = {
     location: 'Wielkopolska (markety sieci Dino)',
     timeline: 'Realizacja pod klucz',
     images: [
-      'images/portfolio/dino-recyklomat-dzien.jpg',
-      'images/portfolio/dino-recyklomat-noc1.jpg',
-      'images/portfolio/dino-recyklomat-noc2.jpg',
+      'images/portfolio/dino-dzien-cover.jpg',
+      'images/portfolio/dino-recyklomat-automat.jpg',
       'images/portfolio/dino-recyklomat-slonce.jpg',
-      'images/portfolio/dino-recyklomat-automat.jpg'
+      'images/portfolio/dino-recyklomat-noc2.jpg',
+      'images/portfolio/dino-recyklomat-noc1.jpg'
     ],
     scope: [
       'Korytowanie i precyzyjne roboty ziemne',
@@ -40,12 +40,12 @@ const projectDetailsData = {
       'images/portfolio/erste-bank-4.jpg'
     ],
     scope: [
-      'Precyzyjne prace malarskie w brandingu korporacyjnym Erste',
-      'Szpachlowanie i bezpyłowe wygładzanie ścian do standardu Q4',
-      'Montaż ścianek działowych, sufitów kasetonowych i zabudów G-K',
-      'Prace realizowane w trybie nocnym i weekendowym dla zachowania ciągłości obsługi banku'
+      'Zabezpieczenie wyposażenia, stanowisk obsługi i posadzek w oddziałach',
+      'Przygotowanie ścian, szpachlowanie i wygładzanie ubytków pod równe krycie',
+      'Precyzyjne malowanie w barwach zgodnych z księgą znaku Erste Bank',
+      'Prace realizowane w trybie weekendowym z pełną gotowością placówki na poniedziałek rano'
     ],
-    description: 'Kompleksowy lifting wizualny placówek bankowych realizowany pod klucz. Prace wymagały najwyższego rygoru czystości, precyzji odcieni farb zgodnych z księgą znaku oraz terminowości w oddawaniu poszczególnych stref banku.'
+    description: 'Odświeżenie i prace malarskie w 15 placówkach bankowych w Wielkopolsce. Zakres obejmował przygotowanie powierzchni, szpachlowanie i wygładzanie ubytków oraz malowanie ścian w barwach marki. Roboty prowadziliśmy w trybie weekendowym, aby oddziały mogły bez przeszkód wrócić do obsługi klientów od poniedziałku rano.'
   },
   'p-deichmann': {
     title: 'Deichmann: Malowanie i prace wykończeniowe salonu',
@@ -186,7 +186,7 @@ const projectDetailsData = {
     description: 'Wykonanie pełnej elewacji ceglanej na budynku z dachem dwuspadowym. Zakres obejmował murowanie ścian zewnętrznych, wyprowadzenie szczytów oraz staranne wykończenie otworów okiennych i drzwiowych.'
   },
   'p-ogrodzenie-klinkier': {
-    title: 'Mur z cegły klinkierowej: Ogrodzenie osiedla domów',
+    title: 'Ogrodzenie osiedla domów: Mur wykończony płytką klinkierową',
     category: 'Płoty i Ogrodzenia',
     location: 'Osiedle mieszkaniowe',
     timeline: 'Kompleksowa realizacja',
@@ -195,12 +195,12 @@ const projectDetailsData = {
       'images/portfolio/ogrodzenie-klinkier-2.jpg'
     ],
     scope: [
-      'Przygotowanie podbudowy i korekta linii ogrodzenia',
-      'Precyzyjne murowanie muru z cegły klinkierowej',
-      'Zwieńczenie i zabezpieczenie korony muru',
-      'Spoinowanie lica i impregnacja hydrofobowa'
+      'Korytowanie i przygotowanie stabilnej podbudowy pod ogrodzenie',
+      'Murowanie konstrukcji muru z zachowaniem pionów i linii osiedla',
+      'Wykończenie powierzchni płytką klinkierową wraz z obróbką narożników',
+      'Precyzyjne spoinowanie i zabezpieczenie korony muru'
     ],
-    description: 'Kompleksowe wykonanie wolnostojącego ogrodzenia z cegły klinkierowej na osiedlu mieszkaniowym. Zakres prac obejmował korektę i przygotowanie podłoża, murowanie lica oraz precyzyjne spoinowanie.'
+    description: 'Kompleksowa realizacja ogrodzenia na osiedlu mieszkaniowym od podstaw - od korytowania i przygotowania podłoża, przez murowanie konstrukcji muru, aż po staranne wykończenie płytką klinkierową i spoinowanie.'
   },
   'p-ogrodzenie-malowanie': {
     title: 'Renowacja i malowanie muru ogrodzeniowego z przęsłami',
@@ -395,5 +395,116 @@ const projectDetailsData = {
       'Kompleksowe wykończenie tarasu i schodów zewnętrznych'
     ],
     description: 'Kompleksowy lifting zewnętrzny klasycznej willi. Przeprowadzono renowację elewacji z rusztowania, hydrofobizację ścian, odnowienie i zabezpieczenie balustrad stalowych oraz wykończenie schodów tarasowych.'
+  },
+  'p-tefra-all': {
+    title: 'Tefra Koncept: Kompleksowe elewacje klinkierowe i ogrodzenia (2025-2026)',
+    category: 'Deweloperzy • Elewacje i Klinkier',
+    location: 'Inwestycje mieszkaniowe Tefra Koncept (Wielkopolska)',
+    timeline: 'Stała współpraca wieloetapowa',
+    images: [
+      'images/portfolio/tefra-sunny-cover.jpg',
+      'images/portfolio/tefra-etap-2026.jpg',
+      'images/portfolio/tefra-budynek1-1.jpg',
+      'images/portfolio/tefra-blizniak-1.jpg',
+      'images/portfolio/tefra-dom-ogrodzenie-1.jpg',
+      'images/portfolio/tefra-parterowy-1.jpg'
+    ],
+    scope: [
+      'Przygotowanie podłoża i montaż płytek elewacyjnych na kolejnych etapach inwestycji',
+      'Precyzyjne wykończenie narożników i glifów płytkami kątowymi',
+      'Murowanie murków wejściowych, słupków i ogrodzeń frontowych z klinkieru',
+      'Fugowanie spoin i zabezpieczenie hydrofobowe lica'
+    ],
+    description: 'Wieloetapowa współpraca podwykonawcza dla dewelopera Tefra Koncept. Powtarzalna jakość wykończenia fasad klinkierowych i terminowe oddawanie kolejnych budynków zgodnie z harmonogramem inwestycji.'
+  },
+  'p-kamionki': {
+    title: 'Kamionki: Ściana z cieniowanej płytki klinkierowej',
+    category: 'Elewacje i Klinkier (2026)',
+    location: 'Kamionki k. Poznania',
+    timeline: 'Realizacja 2026',
+    images: ['images/portfolio/bartek-kamionki-plytka.jpg'],
+    scope: [
+      'Gruntowanie i precyzyjne trasowanie poziomów',
+      'Klejenie cieniowanej płytki klinkierowej z zachowaniem równych spoin i estetyki narożników',
+      'Ręczne spoinowanie i czyszczenie lica'
+    ],
+    description: 'Precyzyjny montaż cieniowanej płytki ceglanej z naciskiem na idealne linie fug i estetykę narożników.'
+  },
+  'p-odolanow': {
+    title: 'Gaz-System S.A. (Odolanów): Ciągi piesze i chodniki techniczne',
+    category: 'Infrastruktura Strategiczna • Brukarstwo',
+    location: 'Obiekt Gaz-System S.A. - Odolanów',
+    timeline: 'Chodniki i ciągi komunikacyjne',
+    images: [
+      'images/portfolio/odolanow-kostka.jpg',
+      'images/portfolio/gaz-system-chodnik-1.jpg',
+      'images/portfolio/gaz-system-chodnik-etap.jpg'
+    ],
+    scope: [
+      'Demontaż starej nawierzchni i korytowanie terenu',
+      'Wyrównanie i zagęszczenie nowej podbudowy z zachowaniem spadków',
+      'Ułożenie trwałych ciągów pieszych z przemysłowej kostki Behaton',
+      'Montaż obrzeży betonowych zgodnie z wymogami BHP obiektu strategicznego'
+    ],
+    description: 'Modernizacja ciągów pieszych i chodników technicznych na terenie obiektu Gaz-System S.A. w Odolanowie. Wykonano demontaż starej nawierzchni, stabilną podbudowę oraz trwałe dojścia z przemysłowej kostki Behaton.'
+  },
+  'p-smyk': {
+    title: 'SMYK: Prace malarskie i odświeżenie lokali oraz zaplecza',
+    category: 'Lokale Komercyjne • Retail (2026)',
+    location: 'Leszno oraz Poznań Franowo',
+    timeline: 'Prace poza godzinami otwarcia',
+    images: [
+      'images/portfolio/smyk-leszno.jpg',
+      'images/portfolio/smyk-franowo.jpg'
+    ],
+    scope: [
+      'Zabezpieczenie stref sprzedaży, regałów i ekspozycji',
+      'Naprawy ubytków, szpachlowanie i malowanie stref klienta oraz zaplecza',
+      'Realizacja w reżimie czystości bez przerywania pracy sklepów'
+    ],
+    description: 'Prace malarsko-odświeżeniowe w czynnych salonach sieci SMYK w Lesznie i na poznańskim Franowie.'
+  },
+  'p-safeproperty': {
+    title: 'Safe Property: Wymiana posadzki gresowej w windzie (Przed / Po)',
+    category: 'Serwis Techniczny • Zarządzanie Nieruchomościami',
+    location: 'Poznań, ul. Wilkońskich 7',
+    timeline: 'Realizacja 2026',
+    images: [
+      'images/portfolio/safeproperty-after.jpg',
+      'images/portfolio/safeproperty-before.jpg'
+    ],
+    scope: [
+      'Demontaż popękanych płytek i przygotowanie podłoża w kabinie windy',
+      'Ułożenie nowego gresu wielkoformatowego z precyzyjnym spoinowaniem',
+      'Zachowanie czystości i ciągłości ruchu mieszkańców / najemców',
+      'Odbiór prac z dokumentacją zdjęciową Przed / Po'
+    ],
+    description: 'Kompleksowa wymiana uszkodzonej posadzki gresowej w windzie na obiekcie zarządzanym przez Safe Property (ul. Wilkońskich 7 w Poznaniu).'
+  },
+  'p-pko': {
+    title: 'Oddział bankowy: Wymiana stolarki drzwiowej z obróbką',
+    category: 'Serwis Techniczny • Bankowość',
+    location: 'Poznań, os. Bolesława Śmiałego',
+    timeline: 'Realizacja 2026',
+    images: ['images/portfolio/pko-drzwi.jpg'],
+    scope: [
+      'Demontaż uszkodzonej stolarki i montaż nowych drzwi z ościeżnicą',
+      'Precyzyjne spasowanie cokołów płytkowych i estetyczne wykończenie styków',
+      'Prace wykonane czysto i terminowo w czynnej placówce'
+    ],
+    description: 'Wymiana drzwi i prace wykończeniowe w oddziale bankowym z zachowaniem najwyższego rygoru estetyki.'
+  },
+  'p-erste-avenida': {
+    title: 'Erste Bank (Galeria Avenida): Demontaż wyspy i oddanie powierzchni',
+    category: 'Serwis Techniczny • Galerie Handlowe',
+    location: 'Poznań, Galeria Avenida',
+    timeline: 'Tryb nocny',
+    images: ['images/portfolio/erste-avenida.jpg'],
+    scope: [
+      'Nocny demontaż zabudowy wyspy sprzedażowej zgodnie z regulaminem galerii',
+      'Zabezpieczenie instalacji i doprowadzenie posadzki do stanu pierwotnego',
+      'Bezproblemowy odbiór techniczny przez administrację obiektu'
+    ],
+    description: 'Sprawny demontaż punktu w czynnej galerii handlowej i przygotowanie powierzchni do bezusterkowego odbioru.'
   }
 };

@@ -1,18 +1,18 @@
-<!-- ================= CONTACT & FAST ESTIMATE ================= -->
+<!-- ================= CONTACT & B2B TERMS ================= -->
 <section class="contact-section" id="contact">
   <div class="container contact-grid">
     <div class="contact-info-panel">
       <div class="section-tag">SKONTAKTUJ SIĘ</div>
-      <h2 class="section-heading">Porozmawiajmy o Twojej inwestycji</h2>
+      <h2 class="section-heading">Zgłoś zlecenie lub porozmawiajmy o stałej obsłudze</h2>
       <p class="lead-text">
-        Niezależnie od tego, czy planujesz elewację domu, utwardzenie placu, czy sieć obiektów komercyjnych – jesteśmy do Twojej dyspozycji.
+        Potrzebujesz mobilnej ekipy do serwisu technicznego, pilnych napraw w lokalach, rebrandingu placówki lub prac budowlanych B2B? Zadzwoń bezpośrednio albo wyślij zgłoszenie.
       </p>
 
       <div class="contact-details-list">
         <div class="contact-row">
           <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
           <div>
-            <span class="c-label">Zadzwoń do nas</span>
+            <span class="c-label">Zadzwoń bezpośrednio</span>
             <a href="tel:+48572533862" class="c-val">+48 572 533 862</a>
           </div>
         </div>
@@ -20,7 +20,7 @@
         <div class="contact-row">
           <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
           <div>
-            <span class="c-label">Napisz e-mail</span>
+            <span class="c-label">Napisz e-mail (zgłoszenia / przedmiary)</span>
             <a href="mailto:kontakt@muraven.pl" class="c-val">kontakt@muraven.pl</a>
           </div>
         </div>
@@ -29,24 +29,39 @@
           <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
           <div>
             <span class="c-label">Obszar działania</span>
-            <span class="c-val">Wielkopolska</span>
+            <span class="c-val">Wielkopolska (większe kontrakty B2B: cała Polska)</span>
           </div>
         </div>
 
         <div class="contact-row">
           <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
           <div>
-            <span class="c-label">Godziny pracy</span>
-            <span class="c-val">Poniedziałek – Sobota: 7:00 – 18:00</span>
+            <span class="c-label">Godziny kontaktu</span>
+            <span class="c-val">Poniedziałek - Sobota: 7:00 - 18:00</span>
           </div>
         </div>
       </div>
 
-      <div class="b2b-notice-box">
-        <i class="fa-solid fa-handshake"></i>
-        <div>
-          <strong>Zapytania przetargowe i B2B</strong>
-          <p>Obsługujemy generalnych wykonawców i sieci handlowe. Zapewniamy szybkie fakturowanie i elastyczne formy rozliczeń.</p>
+      <!-- KARTA WARUNKÓW WSPÓŁPRACY B2B -->
+      <div class="company-registry-card">
+        <h4><i class="fa-solid fa-file-contract"></i> Warunki współpracy i rozliczeń (B2B)</h4>
+        <div class="registry-grid">
+          <div class="registry-item">
+            <span>Rozliczenia</span>
+            <strong>Faktura VAT 23% • Przelew / umowa</strong>
+          </div>
+          <div class="registry-item">
+            <span>Ubezpieczenie</span>
+            <strong>Aktywna polisa OC wykonawcy</strong>
+          </div>
+          <div class="registry-item">
+            <span>Odbiór prac</span>
+            <strong>Protokół + dokumentacja zdjęciowa Przed/Po</strong>
+          </div>
+          <div class="registry-item">
+            <span>Dane do umowy i FV</span>
+            <strong>Przekazywane bezpośrednio w ofercie</strong>
+          </div>
         </div>
       </div>
     </div>
@@ -54,14 +69,14 @@
     <!-- Main Contact Form -->
     <div class="contact-form-panel">
       <div class="form-wrapper-card">
-        <h3>Formularz bezpłatnej wyceny</h3>
-        <p class="form-sub">Wypełnij formularz – skontaktujemy się z gotową wstępną kalkulacją.</p>
+        <h3>Zgłoszenie serwisowe / zapytanie B2B</h3>
+        <p class="form-sub">Opisz krótko usterkę lub zakres prac - wrócimy z odpowiedzią i wstępną wyceną w ciągu 24h.</p>
 
         <form id="main-contact-form" class="main-form">
           <div class="form-row-2">
             <div class="form-group">
               <label for="contact-name">Imię i nazwisko / Firma *</label>
-              <input type="text" id="contact-name" name="name" placeholder="Jan Kowalski" required>
+              <input type="text" id="contact-name" name="name" placeholder="Jan Kowalski / Nazwa firmy" required>
             </div>
             <div class="form-group">
               <label for="contact-phone">Telefon kontaktowy *</label>
@@ -72,17 +87,19 @@
           <div class="form-row-2">
             <div class="form-group">
               <label for="contact-email">Adres e-mail</label>
-              <input type="email" id="contact-email" name="email" placeholder="jan@example.com">
+              <input type="email" id="contact-email" name="email" placeholder="jan@firma.pl">
             </div>
             <div class="form-group">
               <label for="contact-service">Rodzaj prac *</label>
               <div class="select-wrapper">
                 <select id="contact-service" name="service" required>
                   <option value="" disabled selected hidden>Wybierz kategorię...</option>
-                  <option value="klinkier">Elewacje klinkierowe i fasady</option>
-                  <option value="brukarstwo">Brukarstwo i roboty ziemne</option>
-                  <option value="remont">Wykończenie wnętrz / Remont lokalu</option>
-                  <option value="b2b">Obsługa sieci handlowej / B2B</option>
+                  <option value="serwis">Serwis techniczny obiektu / Pilna naprawa B2B</option>
+                  <option value="stala-obsluga">Stała obsługa sieci / Zarządzanie techniczne obiektów</option>
+                  <option value="rebranding">Rebranding / Remont lokalu komercyjnego</option>
+                  <option value="brukarstwo">Podbudowy pod recyklomaty / Brukarstwo B2B</option>
+                  <option value="klinkier">Elewacje klinkierowe i renowacje fasad</option>
+                  <option value="remont-klucz">Kompleksowy remont mieszkania pod klucz</option>
                   <option value="inne">Inne prace specjalistyczne</option>
                 </select>
                 <i class="fa-solid fa-chevron-down select-chevron" aria-hidden="true"></i>
@@ -90,7 +107,7 @@
             </div>
           </div>
 
-          <!-- Wybór preferowanego terminu realizacji prac -->
+          <!-- Dynamiczny wybór preferowanego terminu -->
           <div class="form-group form-term-group">
             <label class="term-label">
               <i class="fa-regular fa-clock"></i> Preferowany termin realizacji / rozpoczęcia prac:
@@ -107,7 +124,7 @@
               <button type="button" class="term-tile" data-term="W ciągu 1-2 miesięcy">
                 <div class="tile-icon"><i class="fa-solid fa-calendar-check"></i></div>
                 <div class="tile-text">
-                  <span class="tile-title">W ciągu 1–2 miesięcy</span>
+                  <span class="tile-title">W ciągu 1-2 miesięcy</span>
                   <span class="tile-sub">Standardowy horyzont planowania</span>
                 </div>
               </button>
@@ -115,49 +132,46 @@
               <button type="button" class="term-tile" data-term="Wskaż miesiąc" data-toggle-months="true">
                 <div class="tile-icon"><i class="fa-solid fa-calendar-days"></i></div>
                 <div class="tile-text">
-                  <span class="tile-title">Wskaż miesiąc / sezon</span>
-                  <span class="tile-sub">Wiosna / Lato / Konkretny miesiąc</span>
+                  <span class="tile-title">Wskaż miesiąc</span>
+                  <span class="tile-sub">Wybierz konkretny miesiąc startu</span>
                 </div>
               </button>
 
-              <button type="button" class="term-tile" data-term="Termin elastyczny (zależy od wyceny)">
+              <button type="button" class="term-tile" data-term="Termin elastyczny">
                 <div class="tile-icon"><i class="fa-solid fa-handshake"></i></div>
                 <div class="tile-text">
                   <span class="tile-title">Elastyczny</span>
-                  <span class="tile-sub">Dostosuję się do wolnych terminów</span>
+                  <span class="tile-sub">Dopasujemy do harmonogramu</span>
                 </div>
               </button>
             </div>
 
-            <!-- Rozwijana siatka miesięcy (dla opcji Wskaż miesiąc) -->
             <div class="term-months-wrapper" id="term-months-wrapper" style="display: none;">
-              <span class="term-months-caption">Wybierz orientacyjny miesiąc rozpoczęcia prac (2026):</span>
-              <div class="months-pill-grid" id="months-pill-grid">
-                <button type="button" class="month-pill" data-month="Kwiecień 2026">Kwiecień 2026</button>
-                <button type="button" class="month-pill active" data-month="Maj 2026">Maj 2026</button>
-                <button type="button" class="month-pill" data-month="Czerwiec 2026">Czerwiec 2026</button>
-                <button type="button" class="month-pill" data-month="Lipiec 2026">Lipiec 2026</button>
-                <button type="button" class="month-pill" data-month="Sierpień 2026">Sierpień 2026</button>
-                <button type="button" class="month-pill" data-month="Jesień 2026">Jesień 2026</button>
-              </div>
+              <span class="term-months-caption">Wybierz orientacyjny miesiąc rozpoczęcia prac:</span>
+              <div class="months-pill-grid" id="months-pill-grid"></div>
             </div>
 
             <input type="hidden" id="contact-term" name="preferred_term" value="Pilne / Od zaraz (1-2 tyg.)">
           </div>
 
           <div class="form-group">
-            <label for="contact-location">Lokalizacja inwestycji & Orientacyjny metraż</label>
-            <input type="text" id="contact-location" name="location" placeholder="np. Poznań, ok. 150 m² elewacji">
+            <label for="contact-location">Lokalizacja obiektu &amp; Krótki opis zakresu</label>
+            <input type="text" id="contact-location" name="location" placeholder="np. Poznań (galeria / lokal), naprawa drzwi i malowanie ściany">
           </div>
 
           <div class="form-group">
-            <label for="contact-message">Opis projektu / Pytania *</label>
-            <textarea id="contact-message" name="message" rows="4" placeholder="Opisz krótko zakres prac, termin realizacji lub pytania..." required></textarea>
+            <label for="contact-message">Opis usterki / Zakres prac *</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Opisz krótko problem, wymagania obiektu (np. prace nocne) lub termin..." required></textarea>
+          </div>
+
+          <div class="form-files-hint">
+            <i class="fa-solid fa-paperclip"></i>
+            <span>Masz zdjęcia usterki, zlecenie serwisowe lub przedmiar? Wyślij je od razu na <a href="mailto:kontakt@muraven.pl">kontakt@muraven.pl</a> - przyspieszy to wycenę.</span>
           </div>
 
           <div class="form-checkbox-group">
             <input type="checkbox" id="contact-consent" required>
-            <label for="contact-consent">Wyrażam zgodę na kontakt telefoniczny lub mailowy w celu przygotowania wyceny.</label>
+            <label for="contact-consent">Wyrażam zgodę na kontakt telefoniczny lub mailowy w celu przygotowania oferty (zgodnie z <a href="#" id="open-privacy-inline" style="color:var(--color-accent);text-decoration:underline;">Polityką prywatności</a>).</label>
           </div>
 
           <button type="submit" class="btn btn-primary btn-block btn-lg" id="submit-btn">

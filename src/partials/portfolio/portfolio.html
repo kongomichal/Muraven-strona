@@ -1,21 +1,107 @@
-<!-- ================= PORTFOLIO SECTION (EXPANDABLE CATEGORIES) ================= -->
+<!-- ================= PORTFOLIO SECTION (WYRÓŻNIONE + 4 KATEGORIE 1:1) ================= -->
 <section class="portfolio-section" id="portfolio">
   <div class="container">
     <div class="section-header-center">
       <div class="section-tag">PORTFOLIO REALIZACJI</div>
       <h2 class="section-heading">Przegląd naszych projektów</h2>
-      <p class="section-subtext">Kliknij w wybraną kategorię prac, aby rozwinąć listę zrealizowanych inwestycji.</p>
+      <p class="section-subtext">Kluczowe realizacje serwisowe i B2B oraz pełny podział prac według kategorii.</p>
+    </div>
+
+    <!-- WYRÓŻNIONE REALIZACJE WIDOCZNE OD RAZU -->
+    <div class="featured-portfolio-wrap">
+      <div class="featured-label-row">
+        <div class="featured-label"><i class="fa-solid fa-star"></i> Wybrane realizacje serwisowe i B2B</div>
+        <span class="featured-hint">Kliknij dowolną realizację, aby otworzyć pełną galerię zdjęć i zakres prac</span>
+      </div>
+
+      <div class="featured-grid">
+        <!-- Featured 1: Tefra Koncept -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/portfolio/tefra-sunny-cover.jpg" alt="Tefra Koncept – elewacje klinkierowe i ogrodzenia" class="project-img">
+            <div class="project-category-badge klinkier">Deweloperzy • Klinkier</div>
+            <div class="project-overlay">
+              <button class="btn-quick-view" data-project-id="p-tefra-all"><i class="fa-solid fa-eye"></i> Zobacz galerię (6 zdjęć)</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span><i class="fa-solid fa-building"></i> Tefra Koncept</span>
+              <span><i class="fa-solid fa-calendar"></i> Cykl inwestycji 2025-2026</span>
+            </div>
+            <h3 class="project-title">Tefra Koncept: Elewacje klinkierowe i ogrodzenia na osiedlach domów</h3>
+            <p class="project-snippet">
+              Stała współpraca deweloperska: montaż płytek elewacyjnych, obróbki narożników, glifów i murowanie murków klinkierowych na kolejnych etapach inwestycji.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Płytka elewacyjna</span>
+              <span class="tag">Kontrakt B2B</span>
+              <span class="tag">Tefra Koncept</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured 2: Erste Bank -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/portfolio/erste-2b-cover.jpg" alt="Erste Bank – rebranding 15 placówek" class="project-img">
+            <div class="project-category-badge wnetrza">Bankowość • Rebranding</div>
+            <div class="project-overlay">
+              <button class="btn-quick-view" data-project-id="p-erste"><i class="fa-solid fa-eye"></i> Zobacz galerię (4 zdjęcia)</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span><i class="fa-solid fa-building-columns"></i> Erste Bank</span>
+              <span><i class="fa-solid fa-calendar-week"></i> 15 placówek • Tryb weekendowy</span>
+            </div>
+            <h3 class="project-title">Erste Bank: Rebranding i remonty w 15 oddziałach</h3>
+            <p class="project-snippet">
+              Ponad 1 300 m² odświeżonych powierzchni bankowych: szpachlowanie i wygładzanie ubytków pod równe krycie oraz malowanie w standardzie księgi znaku - realizowane w trybie weekendowym.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Tryb weekendowy</span>
+              <span class="tag">Szpachlowanie i malowanie</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured 3: Dino Polska -->
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/portfolio/dino-dzien-cover.jpg" alt="Dino Polska – 30+ podbudów pod recyklomaty" class="project-img">
+            <div class="project-category-badge brukarstwo">Sieci Handlowe • Brukarstwo</div>
+            <div class="project-overlay">
+              <button class="btn-quick-view" data-project-id="p-dino"><i class="fa-solid fa-eye"></i> Zobacz galerię (5 zdjęć)</button>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span><i class="fa-solid fa-shop"></i> Dino Polska</span>
+              <span><i class="fa-solid fa-recycle"></i> 30+ lokalizacji</span>
+            </div>
+            <h3 class="project-title">Dino Polska: 30+ podbudów pod recyklomaty</h3>
+            <p class="project-snippet">
+              Korytowanie, stabilizacja kruszywem i kostka przemysłowa pod automaty przy czynnych marketach w całej Wielkopolsce - także w trybie wieczornym i nocnym.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Podbudowa pod obciążenia</span>
+              <span class="tag">Realizacja pod klucz</span>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
 
     <div class="portfolio-categories-container">
 
-      <!-- @include klinkier.html -->
-
-      <!-- @include brukarstwo.html -->
+      <!-- @include serwis.html -->
 
       <!-- @include wnetrza.html -->
 
-      <!-- @include ogrodzenia.html -->
+      <!-- @include brukarstwo.html -->
+
+      <!-- @include klinkier.html -->
 
     </div>
   </div>

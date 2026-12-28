@@ -35,7 +35,10 @@
     grid-column: 1 / -1;
   }
   .partner-logo-item {
-    flex: 0 0 calc((100% - 4 * 32px) / 5);
+    flex: 0 0 calc((100% - 4 * 24px) / 5);
+  }
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -168,6 +171,14 @@
     margin-bottom: 26px;
   }
 
+  .hero-b2b-kicker {
+    font-size: 0.7rem;
+    line-height: 1.35;
+    padding: 6px 12px;
+    border-radius: 12px;
+    max-width: 100%;
+  }
+
   .hero-actions {
     flex-direction: column;
     gap: 12px;
@@ -176,6 +187,10 @@
 
   .hero-actions .btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding: 14px 18px;
+    min-height: 48px;
   }
 
   .hero-card {
@@ -207,11 +222,11 @@
   }
 
   .logos-track {
-    gap: 16px 20px;
+    gap: 14px 16px;
   }
 
   .partner-logo-item {
-    flex: 0 0 calc((100% - 2 * 20px) / 3);
+    flex: 0 0 calc((100% - 2 * 16px) / 3);
     height: 38px;
     padding: 2px 4px;
   }
@@ -222,7 +237,7 @@
   }
 
   .partner-logo-item img[alt="CityFit"] {
-    max-height: 28px;
+    max-height: 30px;
   }
 
   .partner-logo-item img[alt="Dr.Max"] {
@@ -283,6 +298,32 @@
     padding: 26px 20px;
   }
 
+  .service-title,
+  .service-desc {
+    min-height: auto;
+  }
+
+  .b2b-scope-note {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cat-count-pill {
+    display: inline-block;
+    margin: 6px 0 0 0;
+    font-size: 0.72rem;
+  }
+
+  .service-summary-box {
+    flex-direction: column;
+    padding: 16px;
+    gap: 10px;
+  }
+
   /* Category Accordion on Mobile */
   .portfolio-categories-container {
     gap: 16px;
@@ -322,8 +363,10 @@
   }
 
   .cat-btn-label {
-    padding: 8px 16px;
-    font-size: 0.84rem;
+    width: 100%;
+    justify-content: center;
+    padding: 12px 18px;
+    font-size: 0.9rem;
   }
 
   .category-drawer-inner {
@@ -341,7 +384,8 @@
   }
 
   .project-thumb {
-    height: 210px;
+    height: auto;
+    aspect-ratio: 16 / 10;
   }
 
   .project-body {
@@ -392,6 +436,19 @@
     gap: 0;
   }
 
+  .company-registry-card {
+    padding: 18px 16px;
+  }
+
+  .registry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-files-hint {
+    align-items: flex-start;
+    font-size: 0.8rem;
+  }
+
   /* Modal on Mobile */
   .project-modal {
     padding: 12px;
@@ -431,7 +488,7 @@
 
   /* Footer */
   .footer {
-    padding: 50px 0 25px;
+    padding: 50px 0 36px;
   }
 
   .footer-inner {
@@ -511,5 +568,18 @@
 
   .modal-dialog {
     padding: 20px 14px;
+  }
+
+  .featured-label-row {
+    gap: 6px;
+  }
+
+  .featured-hint {
+    font-size: 0.78rem;
+  }
+
+  .b2b-scope-note {
+    padding: 14px 16px;
+    font-size: 0.85rem;
   }
 }

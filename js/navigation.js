@@ -86,11 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function setActiveNav(activeId) {
     navItems.forEach(item => {
       const href = item.getAttribute('href');
-      if (href === activeId && !item.classList.contains('nav-btn-primary')) {
-        item.classList.add('active');
-      } else if (!item.classList.contains('nav-btn-primary')) {
-        item.classList.remove('active');
-      }
+      item.classList.toggle('active', href === activeId);
     });
   }
 
@@ -109,12 +105,19 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
+    // Jeśli jesteśmy na samym dole strony (sekcja kontakt / stopka)
+    if (scrollBottom >= docHeight - 80) {
+      navItems.forEach(item => {
+        item.classList.toggle('active', item.getAttribute('href') === '#contact');
+      });
+      return;
+    }
+
     // Sprawdzamy kolejne sekcje
     let currentActiveId = '#home';
     for (let i = 0; i < sectionEntries.length; i++) {
       const entry = sectionEntries[i];
       const top = entry.section.offsetTop;
-      const height = entry.section.offsetHeight;
 
       if (currentPos >= top) {
         currentActiveId = entry.id;

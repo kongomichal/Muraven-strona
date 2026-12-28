@@ -421,3 +421,70 @@
   padding: 12px;
   border-radius: var(--radius-md);
 }
+
+/* Karta warunków współpracy B2B */
+.company-registry-card {
+  margin-top: 22px;
+  background: #f8fafc;
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.company-registry-card h4 {
+  font-size: 0.96rem;
+  color: var(--color-primary);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.company-registry-card h4 i {
+  color: var(--color-cyan);
+}
+
+.registry-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  font-size: 0.84rem;
+}
+
+.registry-item span {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-light);
+  font-weight: 700;
+}
+
+.registry-item strong {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.form-files-hint {
+  margin-top: -8px;
+  margin-bottom: 18px;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-files-hint i {
+  color: var(--color-cyan);
+}
+
+.form-files-hint a {
+  color: var(--color-accent);
+  font-weight: 700;
+  text-decoration: underline;
+}

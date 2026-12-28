@@ -84,9 +84,28 @@
   max-width: 580px;
 }
 
+.hero-b2b-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(36, 185, 192, 0.12);
+  border: 1px solid rgba(36, 185, 192, 0.35);
+  color: #5eead4;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+  width: fit-content;
+}
+
 .hero-actions {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 4px;
   margin-bottom: 0;
 }
 
@@ -131,7 +150,7 @@
 }
 
 .trust-header-title i {
-  color: var(--color-secondary);
+  color: var(--color-cyan);
   font-size: 1.05rem;
 }
 
