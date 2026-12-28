@@ -227,6 +227,25 @@
       vertical-align: middle;
     }
 
+    /* Wyrazisty przycisk "Rozwiń realizacje" */
+    .cat-btn-label {
+      background-color: var(--color-accent);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(212, 35, 116, 0.3);
+      transition: var(--transition);
+    }
+    .category-trigger:hover .cat-btn-label {
+      background-color: var(--color-accent-hover);
+      color: #ffffff;
+      box-shadow: 0 6px 20px rgba(212, 35, 116, 0.45);
+      transform: translateY(-1px);
+    }
+    .category-block.open .cat-btn-label {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(18, 35, 48, 0.22);
+    }
+
     /* Boks podsumowania serwisu technicznego w kategorii 1 */
     .service-summary-box {
       margin-top: 22px;
